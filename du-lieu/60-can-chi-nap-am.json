@@ -1,0 +1,902 @@
+[
+    {
+        "so_thu_tu": 1,
+        "can_chi": "Giáp Tý",
+        "can": "Giáp",
+        "chi": "Tý",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Mộc",
+        "hanh_cua_chi": "Thủy",
+        "nap_am": "Hải Trung Kim",
+        "hanh_nap_am": "Kim",
+        "nam_am_lich": [
+            1924,
+            1984
+        ]
+    },
+    {
+        "so_thu_tu": 2,
+        "can_chi": "Ất Sửu",
+        "can": "Ất",
+        "chi": "Sửu",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Mộc",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Hải Trung Kim",
+        "hanh_nap_am": "Kim",
+        "nam_am_lich": [
+            1925,
+            1985
+        ]
+    },
+    {
+        "so_thu_tu": 3,
+        "can_chi": "Bính Dần",
+        "can": "Bính",
+        "chi": "Dần",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Hỏa",
+        "hanh_cua_chi": "Mộc",
+        "nap_am": "Lư Trung Hỏa",
+        "hanh_nap_am": "Hỏa",
+        "nam_am_lich": [
+            1926,
+            1986
+        ]
+    },
+    {
+        "so_thu_tu": 4,
+        "can_chi": "Đinh Mão",
+        "can": "Đinh",
+        "chi": "Mão",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Hỏa",
+        "hanh_cua_chi": "Mộc",
+        "nap_am": "Lư Trung Hỏa",
+        "hanh_nap_am": "Hỏa",
+        "nam_am_lich": [
+            1927,
+            1987
+        ]
+    },
+    {
+        "so_thu_tu": 5,
+        "can_chi": "Mậu Thìn",
+        "can": "Mậu",
+        "chi": "Thìn",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Thổ",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Đại Lâm Mộc",
+        "hanh_nap_am": "Mộc",
+        "nam_am_lich": [
+            1928,
+            1988
+        ]
+    },
+    {
+        "so_thu_tu": 6,
+        "can_chi": "Kỷ Tỵ",
+        "can": "Kỷ",
+        "chi": "Tỵ",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Thổ",
+        "hanh_cua_chi": "Hỏa",
+        "nap_am": "Đại Lâm Mộc",
+        "hanh_nap_am": "Mộc",
+        "nam_am_lich": [
+            1929,
+            1989
+        ]
+    },
+    {
+        "so_thu_tu": 7,
+        "can_chi": "Canh Ngọ",
+        "can": "Canh",
+        "chi": "Ngọ",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Kim",
+        "hanh_cua_chi": "Hỏa",
+        "nap_am": "Lộ Bàng Thổ",
+        "hanh_nap_am": "Thổ",
+        "nam_am_lich": [
+            1930,
+            1990
+        ]
+    },
+    {
+        "so_thu_tu": 8,
+        "can_chi": "Tân Mùi",
+        "can": "Tân",
+        "chi": "Mùi",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Kim",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Lộ Bàng Thổ",
+        "hanh_nap_am": "Thổ",
+        "nam_am_lich": [
+            1931,
+            1991
+        ]
+    },
+    {
+        "so_thu_tu": 9,
+        "can_chi": "Nhâm Thân",
+        "can": "Nhâm",
+        "chi": "Thân",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Thủy",
+        "hanh_cua_chi": "Kim",
+        "nap_am": "Kiếm Phong Kim",
+        "hanh_nap_am": "Kim",
+        "nam_am_lich": [
+            1932,
+            1992
+        ]
+    },
+    {
+        "so_thu_tu": 10,
+        "can_chi": "Quý Dậu",
+        "can": "Quý",
+        "chi": "Dậu",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Thủy",
+        "hanh_cua_chi": "Kim",
+        "nap_am": "Kiếm Phong Kim",
+        "hanh_nap_am": "Kim",
+        "nam_am_lich": [
+            1933,
+            1993
+        ]
+    },
+    {
+        "so_thu_tu": 11,
+        "can_chi": "Giáp Tuất",
+        "can": "Giáp",
+        "chi": "Tuất",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Mộc",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Sơn Đầu Hỏa",
+        "hanh_nap_am": "Hỏa",
+        "nam_am_lich": [
+            1934,
+            1994
+        ]
+    },
+    {
+        "so_thu_tu": 12,
+        "can_chi": "Ất Hợi",
+        "can": "Ất",
+        "chi": "Hợi",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Mộc",
+        "hanh_cua_chi": "Thủy",
+        "nap_am": "Sơn Đầu Hỏa",
+        "hanh_nap_am": "Hỏa",
+        "nam_am_lich": [
+            1935,
+            1995
+        ]
+    },
+    {
+        "so_thu_tu": 13,
+        "can_chi": "Bính Tý",
+        "can": "Bính",
+        "chi": "Tý",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Hỏa",
+        "hanh_cua_chi": "Thủy",
+        "nap_am": "Giản Hạ Thủy",
+        "hanh_nap_am": "Thủy",
+        "nam_am_lich": [
+            1936,
+            1996
+        ]
+    },
+    {
+        "so_thu_tu": 14,
+        "can_chi": "Đinh Sửu",
+        "can": "Đinh",
+        "chi": "Sửu",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Hỏa",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Giản Hạ Thủy",
+        "hanh_nap_am": "Thủy",
+        "nam_am_lich": [
+            1937,
+            1997
+        ]
+    },
+    {
+        "so_thu_tu": 15,
+        "can_chi": "Mậu Dần",
+        "can": "Mậu",
+        "chi": "Dần",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Thổ",
+        "hanh_cua_chi": "Mộc",
+        "nap_am": "Thành Đầu Thổ",
+        "hanh_nap_am": "Thổ",
+        "nam_am_lich": [
+            1938,
+            1998
+        ]
+    },
+    {
+        "so_thu_tu": 16,
+        "can_chi": "Kỷ Mão",
+        "can": "Kỷ",
+        "chi": "Mão",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Thổ",
+        "hanh_cua_chi": "Mộc",
+        "nap_am": "Thành Đầu Thổ",
+        "hanh_nap_am": "Thổ",
+        "nam_am_lich": [
+            1939,
+            1999
+        ]
+    },
+    {
+        "so_thu_tu": 17,
+        "can_chi": "Canh Thìn",
+        "can": "Canh",
+        "chi": "Thìn",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Kim",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Bạch Lạp Kim",
+        "hanh_nap_am": "Kim",
+        "nam_am_lich": [
+            1940,
+            2000
+        ]
+    },
+    {
+        "so_thu_tu": 18,
+        "can_chi": "Tân Tỵ",
+        "can": "Tân",
+        "chi": "Tỵ",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Kim",
+        "hanh_cua_chi": "Hỏa",
+        "nap_am": "Bạch Lạp Kim",
+        "hanh_nap_am": "Kim",
+        "nam_am_lich": [
+            1941,
+            2001
+        ]
+    },
+    {
+        "so_thu_tu": 19,
+        "can_chi": "Nhâm Ngọ",
+        "can": "Nhâm",
+        "chi": "Ngọ",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Thủy",
+        "hanh_cua_chi": "Hỏa",
+        "nap_am": "Dương Liễu Mộc",
+        "hanh_nap_am": "Mộc",
+        "nam_am_lich": [
+            1942,
+            2002
+        ]
+    },
+    {
+        "so_thu_tu": 20,
+        "can_chi": "Quý Mùi",
+        "can": "Quý",
+        "chi": "Mùi",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Thủy",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Dương Liễu Mộc",
+        "hanh_nap_am": "Mộc",
+        "nam_am_lich": [
+            1943,
+            2003
+        ]
+    },
+    {
+        "so_thu_tu": 21,
+        "can_chi": "Giáp Thân",
+        "can": "Giáp",
+        "chi": "Thân",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Mộc",
+        "hanh_cua_chi": "Kim",
+        "nap_am": "Tuyền Trung Thủy",
+        "hanh_nap_am": "Thủy",
+        "nam_am_lich": [
+            1944,
+            2004
+        ]
+    },
+    {
+        "so_thu_tu": 22,
+        "can_chi": "Ất Dậu",
+        "can": "Ất",
+        "chi": "Dậu",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Mộc",
+        "hanh_cua_chi": "Kim",
+        "nap_am": "Tuyền Trung Thủy",
+        "hanh_nap_am": "Thủy",
+        "nam_am_lich": [
+            1945,
+            2005
+        ]
+    },
+    {
+        "so_thu_tu": 23,
+        "can_chi": "Bính Tuất",
+        "can": "Bính",
+        "chi": "Tuất",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Hỏa",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Ốc Thượng Thổ",
+        "hanh_nap_am": "Thổ",
+        "nam_am_lich": [
+            1946,
+            2006
+        ]
+    },
+    {
+        "so_thu_tu": 24,
+        "can_chi": "Đinh Hợi",
+        "can": "Đinh",
+        "chi": "Hợi",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Hỏa",
+        "hanh_cua_chi": "Thủy",
+        "nap_am": "Ốc Thượng Thổ",
+        "hanh_nap_am": "Thổ",
+        "nam_am_lich": [
+            1947,
+            2007
+        ]
+    },
+    {
+        "so_thu_tu": 25,
+        "can_chi": "Mậu Tý",
+        "can": "Mậu",
+        "chi": "Tý",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Thổ",
+        "hanh_cua_chi": "Thủy",
+        "nap_am": "Tích Lịch Hỏa",
+        "hanh_nap_am": "Hỏa",
+        "nam_am_lich": [
+            1948,
+            2008
+        ]
+    },
+    {
+        "so_thu_tu": 26,
+        "can_chi": "Kỷ Sửu",
+        "can": "Kỷ",
+        "chi": "Sửu",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Thổ",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Tích Lịch Hỏa",
+        "hanh_nap_am": "Hỏa",
+        "nam_am_lich": [
+            1949,
+            2009
+        ]
+    },
+    {
+        "so_thu_tu": 27,
+        "can_chi": "Canh Dần",
+        "can": "Canh",
+        "chi": "Dần",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Kim",
+        "hanh_cua_chi": "Mộc",
+        "nap_am": "Tùng Bách Mộc",
+        "hanh_nap_am": "Mộc",
+        "nam_am_lich": [
+            1950,
+            2010
+        ]
+    },
+    {
+        "so_thu_tu": 28,
+        "can_chi": "Tân Mão",
+        "can": "Tân",
+        "chi": "Mão",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Kim",
+        "hanh_cua_chi": "Mộc",
+        "nap_am": "Tùng Bách Mộc",
+        "hanh_nap_am": "Mộc",
+        "nam_am_lich": [
+            1951,
+            2011
+        ]
+    },
+    {
+        "so_thu_tu": 29,
+        "can_chi": "Nhâm Thìn",
+        "can": "Nhâm",
+        "chi": "Thìn",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Thủy",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Trường Lưu Thủy",
+        "hanh_nap_am": "Thủy",
+        "nam_am_lich": [
+            1952,
+            2012
+        ]
+    },
+    {
+        "so_thu_tu": 30,
+        "can_chi": "Quý Tỵ",
+        "can": "Quý",
+        "chi": "Tỵ",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Thủy",
+        "hanh_cua_chi": "Hỏa",
+        "nap_am": "Trường Lưu Thủy",
+        "hanh_nap_am": "Thủy",
+        "nam_am_lich": [
+            1953,
+            2013
+        ]
+    },
+    {
+        "so_thu_tu": 31,
+        "can_chi": "Giáp Ngọ",
+        "can": "Giáp",
+        "chi": "Ngọ",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Mộc",
+        "hanh_cua_chi": "Hỏa",
+        "nap_am": "Sa Trung Kim",
+        "hanh_nap_am": "Kim",
+        "nam_am_lich": [
+            1954,
+            2014
+        ]
+    },
+    {
+        "so_thu_tu": 32,
+        "can_chi": "Ất Mùi",
+        "can": "Ất",
+        "chi": "Mùi",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Mộc",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Sa Trung Kim",
+        "hanh_nap_am": "Kim",
+        "nam_am_lich": [
+            1955,
+            2015
+        ]
+    },
+    {
+        "so_thu_tu": 33,
+        "can_chi": "Bính Thân",
+        "can": "Bính",
+        "chi": "Thân",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Hỏa",
+        "hanh_cua_chi": "Kim",
+        "nap_am": "Sơn Hạ Hỏa",
+        "hanh_nap_am": "Hỏa",
+        "nam_am_lich": [
+            1956,
+            2016
+        ]
+    },
+    {
+        "so_thu_tu": 34,
+        "can_chi": "Đinh Dậu",
+        "can": "Đinh",
+        "chi": "Dậu",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Hỏa",
+        "hanh_cua_chi": "Kim",
+        "nap_am": "Sơn Hạ Hỏa",
+        "hanh_nap_am": "Hỏa",
+        "nam_am_lich": [
+            1957,
+            2017
+        ]
+    },
+    {
+        "so_thu_tu": 35,
+        "can_chi": "Mậu Tuất",
+        "can": "Mậu",
+        "chi": "Tuất",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Thổ",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Bình Địa Mộc",
+        "hanh_nap_am": "Mộc",
+        "nam_am_lich": [
+            1958,
+            2018
+        ]
+    },
+    {
+        "so_thu_tu": 36,
+        "can_chi": "Kỷ Hợi",
+        "can": "Kỷ",
+        "chi": "Hợi",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Thổ",
+        "hanh_cua_chi": "Thủy",
+        "nap_am": "Bình Địa Mộc",
+        "hanh_nap_am": "Mộc",
+        "nam_am_lich": [
+            1959,
+            2019
+        ]
+    },
+    {
+        "so_thu_tu": 37,
+        "can_chi": "Canh Tý",
+        "can": "Canh",
+        "chi": "Tý",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Kim",
+        "hanh_cua_chi": "Thủy",
+        "nap_am": "Bích Thượng Thổ",
+        "hanh_nap_am": "Thổ",
+        "nam_am_lich": [
+            1960,
+            2020
+        ]
+    },
+    {
+        "so_thu_tu": 38,
+        "can_chi": "Tân Sửu",
+        "can": "Tân",
+        "chi": "Sửu",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Kim",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Bích Thượng Thổ",
+        "hanh_nap_am": "Thổ",
+        "nam_am_lich": [
+            1961,
+            2021
+        ]
+    },
+    {
+        "so_thu_tu": 39,
+        "can_chi": "Nhâm Dần",
+        "can": "Nhâm",
+        "chi": "Dần",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Thủy",
+        "hanh_cua_chi": "Mộc",
+        "nap_am": "Kim Bạch Kim",
+        "hanh_nap_am": "Kim",
+        "nam_am_lich": [
+            1962,
+            2022
+        ]
+    },
+    {
+        "so_thu_tu": 40,
+        "can_chi": "Quý Mão",
+        "can": "Quý",
+        "chi": "Mão",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Thủy",
+        "hanh_cua_chi": "Mộc",
+        "nap_am": "Kim Bạch Kim",
+        "hanh_nap_am": "Kim",
+        "nam_am_lich": [
+            1963,
+            2023
+        ]
+    },
+    {
+        "so_thu_tu": 41,
+        "can_chi": "Giáp Thìn",
+        "can": "Giáp",
+        "chi": "Thìn",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Mộc",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Phú Đăng Hỏa",
+        "hanh_nap_am": "Hỏa",
+        "nam_am_lich": [
+            1964,
+            2024
+        ]
+    },
+    {
+        "so_thu_tu": 42,
+        "can_chi": "Ất Tỵ",
+        "can": "Ất",
+        "chi": "Tỵ",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Mộc",
+        "hanh_cua_chi": "Hỏa",
+        "nap_am": "Phú Đăng Hỏa",
+        "hanh_nap_am": "Hỏa",
+        "nam_am_lich": [
+            1965,
+            2025
+        ]
+    },
+    {
+        "so_thu_tu": 43,
+        "can_chi": "Bính Ngọ",
+        "can": "Bính",
+        "chi": "Ngọ",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Hỏa",
+        "hanh_cua_chi": "Hỏa",
+        "nap_am": "Thiên Hà Thủy",
+        "hanh_nap_am": "Thủy",
+        "nam_am_lich": [
+            1966,
+            2026
+        ]
+    },
+    {
+        "so_thu_tu": 44,
+        "can_chi": "Đinh Mùi",
+        "can": "Đinh",
+        "chi": "Mùi",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Hỏa",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Thiên Hà Thủy",
+        "hanh_nap_am": "Thủy",
+        "nam_am_lich": [
+            1967,
+            2027
+        ]
+    },
+    {
+        "so_thu_tu": 45,
+        "can_chi": "Mậu Thân",
+        "can": "Mậu",
+        "chi": "Thân",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Thổ",
+        "hanh_cua_chi": "Kim",
+        "nap_am": "Đại Trạch Thổ",
+        "hanh_nap_am": "Thổ",
+        "nam_am_lich": [
+            1968,
+            2028
+        ]
+    },
+    {
+        "so_thu_tu": 46,
+        "can_chi": "Kỷ Dậu",
+        "can": "Kỷ",
+        "chi": "Dậu",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Thổ",
+        "hanh_cua_chi": "Kim",
+        "nap_am": "Đại Trạch Thổ",
+        "hanh_nap_am": "Thổ",
+        "nam_am_lich": [
+            1969,
+            2029
+        ]
+    },
+    {
+        "so_thu_tu": 47,
+        "can_chi": "Canh Tuất",
+        "can": "Canh",
+        "chi": "Tuất",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Kim",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Thoa Xuyến Kim",
+        "hanh_nap_am": "Kim",
+        "nam_am_lich": [
+            1970,
+            2030
+        ]
+    },
+    {
+        "so_thu_tu": 48,
+        "can_chi": "Tân Hợi",
+        "can": "Tân",
+        "chi": "Hợi",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Kim",
+        "hanh_cua_chi": "Thủy",
+        "nap_am": "Thoa Xuyến Kim",
+        "hanh_nap_am": "Kim",
+        "nam_am_lich": [
+            1971,
+            2031
+        ]
+    },
+    {
+        "so_thu_tu": 49,
+        "can_chi": "Nhâm Tý",
+        "can": "Nhâm",
+        "chi": "Tý",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Thủy",
+        "hanh_cua_chi": "Thủy",
+        "nap_am": "Tang Đố Mộc",
+        "hanh_nap_am": "Mộc",
+        "nam_am_lich": [
+            1972,
+            2032
+        ]
+    },
+    {
+        "so_thu_tu": 50,
+        "can_chi": "Quý Sửu",
+        "can": "Quý",
+        "chi": "Sửu",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Thủy",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Tang Đố Mộc",
+        "hanh_nap_am": "Mộc",
+        "nam_am_lich": [
+            1973,
+            2033
+        ]
+    },
+    {
+        "so_thu_tu": 51,
+        "can_chi": "Giáp Dần",
+        "can": "Giáp",
+        "chi": "Dần",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Mộc",
+        "hanh_cua_chi": "Mộc",
+        "nap_am": "Đại Khê Thủy",
+        "hanh_nap_am": "Thủy",
+        "nam_am_lich": [
+            1974,
+            2034
+        ]
+    },
+    {
+        "so_thu_tu": 52,
+        "can_chi": "Ất Mão",
+        "can": "Ất",
+        "chi": "Mão",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Mộc",
+        "hanh_cua_chi": "Mộc",
+        "nap_am": "Đại Khê Thủy",
+        "hanh_nap_am": "Thủy",
+        "nam_am_lich": [
+            1975,
+            2035
+        ]
+    },
+    {
+        "so_thu_tu": 53,
+        "can_chi": "Bính Thìn",
+        "can": "Bính",
+        "chi": "Thìn",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Hỏa",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Sa Trung Thổ",
+        "hanh_nap_am": "Thổ",
+        "nam_am_lich": [
+            1976,
+            2036
+        ]
+    },
+    {
+        "so_thu_tu": 54,
+        "can_chi": "Đinh Tỵ",
+        "can": "Đinh",
+        "chi": "Tỵ",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Hỏa",
+        "hanh_cua_chi": "Hỏa",
+        "nap_am": "Sa Trung Thổ",
+        "hanh_nap_am": "Thổ",
+        "nam_am_lich": [
+            1977,
+            2037
+        ]
+    },
+    {
+        "so_thu_tu": 55,
+        "can_chi": "Mậu Ngọ",
+        "can": "Mậu",
+        "chi": "Ngọ",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Thổ",
+        "hanh_cua_chi": "Hỏa",
+        "nap_am": "Thiên Thượng Hỏa",
+        "hanh_nap_am": "Hỏa",
+        "nam_am_lich": [
+            1978,
+            2038
+        ]
+    },
+    {
+        "so_thu_tu": 56,
+        "can_chi": "Kỷ Mùi",
+        "can": "Kỷ",
+        "chi": "Mùi",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Thổ",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Thiên Thượng Hỏa",
+        "hanh_nap_am": "Hỏa",
+        "nam_am_lich": [
+            1979,
+            2039
+        ]
+    },
+    {
+        "so_thu_tu": 57,
+        "can_chi": "Canh Thân",
+        "can": "Canh",
+        "chi": "Thân",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Kim",
+        "hanh_cua_chi": "Kim",
+        "nap_am": "Thạch Lựu Mộc",
+        "hanh_nap_am": "Mộc",
+        "nam_am_lich": [
+            1980,
+            2040
+        ]
+    },
+    {
+        "so_thu_tu": 58,
+        "can_chi": "Tân Dậu",
+        "can": "Tân",
+        "chi": "Dậu",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Kim",
+        "hanh_cua_chi": "Kim",
+        "nap_am": "Thạch Lựu Mộc",
+        "hanh_nap_am": "Mộc",
+        "nam_am_lich": [
+            1981,
+            2041
+        ]
+    },
+    {
+        "so_thu_tu": 59,
+        "can_chi": "Nhâm Tuất",
+        "can": "Nhâm",
+        "chi": "Tuất",
+        "am_duong": "Dương",
+        "hanh_cua_can": "Thủy",
+        "hanh_cua_chi": "Thổ",
+        "nap_am": "Đại Hải Thủy",
+        "hanh_nap_am": "Thủy",
+        "nam_am_lich": [
+            1982,
+            2042
+        ]
+    },
+    {
+        "so_thu_tu": 60,
+        "can_chi": "Quý Hợi",
+        "can": "Quý",
+        "chi": "Hợi",
+        "am_duong": "Âm",
+        "hanh_cua_can": "Thủy",
+        "hanh_cua_chi": "Thủy",
+        "nap_am": "Đại Hải Thủy",
+        "hanh_nap_am": "Thủy",
+        "nam_am_lich": [
+            1983,
+            2043
+        ]
+    }
+]

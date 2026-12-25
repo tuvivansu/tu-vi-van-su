@@ -1,0 +1,655 @@
+[
+    {
+        "ma": "ha-noi",
+        "ten": "Hà Nội",
+        "loai_hien_nay": "thành phố trực thuộc trung ương",
+        "loai_01_07_2025": "thành phố trực thuộc trung ương",
+        "gop_tu": [
+            "Hà Nội"
+        ],
+        "dien_tich_km2": 3359.84,
+        "dan_so_tb_2024": 8717600,
+        "so_xa": 75,
+        "so_phuong": 51,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "40"
+        ]
+    },
+    {
+        "ma": "hue",
+        "ten": "Huế",
+        "loai_hien_nay": "thành phố trực thuộc trung ương",
+        "loai_01_07_2025": "thành phố trực thuộc trung ương",
+        "gop_tu": [
+            "Thừa Thiên Huế"
+        ],
+        "dien_tich_km2": 4947.11,
+        "dan_so_tb_2024": 1178600,
+        "so_xa": 19,
+        "so_phuong": 21,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "75"
+        ]
+    },
+    {
+        "ma": "lai-chau",
+        "ten": "Lai Châu",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Lai Châu"
+        ],
+        "dien_tich_km2": 9068.73,
+        "dan_so_tb_2024": 495500,
+        "so_xa": 36,
+        "so_phuong": 2,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "25"
+        ]
+    },
+    {
+        "ma": "dien-bien",
+        "ten": "Điện Biên",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Điện Biên"
+        ],
+        "dien_tich_km2": 9539.93,
+        "dan_so_tb_2024": 656700,
+        "so_xa": 42,
+        "so_phuong": 3,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "27"
+        ]
+    },
+    {
+        "ma": "son-la",
+        "ten": "Sơn La",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Sơn La"
+        ],
+        "dien_tich_km2": 14108.89,
+        "dan_so_tb_2024": 1330600,
+        "so_xa": 67,
+        "so_phuong": 8,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "26"
+        ]
+    },
+    {
+        "ma": "lang-son",
+        "ten": "Lạng Sơn",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Lạng Sơn"
+        ],
+        "dien_tich_km2": 8310.18,
+        "dan_so_tb_2024": 814000,
+        "so_xa": 61,
+        "so_phuong": 4,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "12"
+        ]
+    },
+    {
+        "ma": "quang-ninh",
+        "ten": "Quảng Ninh",
+        "loai_hien_nay": "thành phố trực thuộc trung ương",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Quảng Ninh"
+        ],
+        "dien_tich_km2": 6207.95,
+        "dan_so_tb_2024": 1396500,
+        "so_xa": 22,
+        "so_phuong": 30,
+        "so_dac_khu": 2,
+        "bien_so": [
+            "14"
+        ]
+    },
+    {
+        "ma": "thanh-hoa",
+        "ten": "Thanh Hóa",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Thanh Hóa"
+        ],
+        "dien_tich_km2": 11114.71,
+        "dan_so_tb_2024": 3764200,
+        "so_xa": 147,
+        "so_phuong": 19,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "36"
+        ]
+    },
+    {
+        "ma": "nghe-an",
+        "ten": "Nghệ An",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Nghệ An"
+        ],
+        "dien_tich_km2": 16486.5,
+        "dan_so_tb_2024": 3472300,
+        "so_xa": 119,
+        "so_phuong": 11,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "37"
+        ]
+    },
+    {
+        "ma": "ha-tinh",
+        "ten": "Hà Tĩnh",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Hà Tĩnh"
+        ],
+        "dien_tich_km2": 5994.45,
+        "dan_so_tb_2024": 1329800,
+        "so_xa": 60,
+        "so_phuong": 9,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "38"
+        ]
+    },
+    {
+        "ma": "cao-bang",
+        "ten": "Cao Bằng",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Cao Bằng"
+        ],
+        "dien_tich_km2": 6700.39,
+        "dan_so_tb_2024": 558500,
+        "so_xa": 53,
+        "so_phuong": 3,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "11"
+        ]
+    },
+    {
+        "ma": "tuyen-quang",
+        "ten": "Tuyên Quang",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Tuyên Quang",
+            "Hà Giang"
+        ],
+        "dien_tich_km2": 13795.5,
+        "dan_so_tb_2024": 1731700,
+        "so_xa": 117,
+        "so_phuong": 7,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "22",
+            "23"
+        ]
+    },
+    {
+        "ma": "lao-cai",
+        "ten": "Lào Cai",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Lào Cai",
+            "Yên Bái"
+        ],
+        "dien_tich_km2": 13256.92,
+        "dan_so_tb_2024": 1656600,
+        "so_xa": 89,
+        "so_phuong": 10,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "21",
+            "24"
+        ]
+    },
+    {
+        "ma": "thai-nguyen",
+        "ten": "Thái Nguyên",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Thái Nguyên",
+            "Bắc Kạn"
+        ],
+        "dien_tich_km2": 8375.21,
+        "dan_so_tb_2024": 1694500,
+        "so_xa": 77,
+        "so_phuong": 15,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "20",
+            "97"
+        ]
+    },
+    {
+        "ma": "phu-tho",
+        "ten": "Phú Thọ",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Phú Thọ",
+            "Vĩnh Phúc",
+            "Hòa Bình"
+        ],
+        "dien_tich_km2": 9361.38,
+        "dan_so_tb_2024": 3663700,
+        "so_xa": 133,
+        "so_phuong": 15,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "19",
+            "28",
+            "88"
+        ]
+    },
+    {
+        "ma": "bac-ninh",
+        "ten": "Bắc Ninh",
+        "loai_hien_nay": "thành phố trực thuộc trung ương",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Bắc Ninh",
+            "Bắc Giang"
+        ],
+        "dien_tich_km2": 4718.6,
+        "dan_so_tb_2024": 3509200,
+        "so_xa": 66,
+        "so_phuong": 33,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "98",
+            "99"
+        ]
+    },
+    {
+        "ma": "hung-yen",
+        "ten": "Hưng Yên",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Hưng Yên",
+            "Thái Bình"
+        ],
+        "dien_tich_km2": 2514.81,
+        "dan_so_tb_2024": 3208500,
+        "so_xa": 93,
+        "so_phuong": 11,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "17",
+            "89"
+        ]
+    },
+    {
+        "ma": "hai-phong",
+        "ten": "Hải Phòng",
+        "loai_hien_nay": "thành phố trực thuộc trung ương",
+        "loai_01_07_2025": "thành phố trực thuộc trung ương",
+        "gop_tu": [
+            "Hải Phòng",
+            "Hải Dương"
+        ],
+        "dien_tich_km2": 3194.72,
+        "dan_so_tb_2024": 4102700,
+        "so_xa": 67,
+        "so_phuong": 45,
+        "so_dac_khu": 2,
+        "bien_so": [
+            "15",
+            "16",
+            "34"
+        ]
+    },
+    {
+        "ma": "ninh-binh",
+        "ten": "Ninh Bình",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Ninh Bình",
+            "Nam Định",
+            "Hà Nam"
+        ],
+        "dien_tich_km2": 3942.62,
+        "dan_so_tb_2024": 3818700,
+        "so_xa": 97,
+        "so_phuong": 32,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "18",
+            "35",
+            "90"
+        ]
+    },
+    {
+        "ma": "quang-tri",
+        "ten": "Quảng Trị",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Quảng Trị",
+            "Quảng Bình"
+        ],
+        "dien_tich_km2": 12700,
+        "dan_so_tb_2024": 1584000,
+        "so_xa": 69,
+        "so_phuong": 8,
+        "so_dac_khu": 1,
+        "bien_so": [
+            "73",
+            "74"
+        ]
+    },
+    {
+        "ma": "da-nang",
+        "ten": "Đà Nẵng",
+        "loai_hien_nay": "thành phố trực thuộc trung ương",
+        "loai_01_07_2025": "thành phố trực thuộc trung ương",
+        "gop_tu": [
+            "Đà Nẵng",
+            "Quảng Nam"
+        ],
+        "dien_tich_km2": 11859.59,
+        "dan_so_tb_2024": 2819900,
+        "so_xa": 70,
+        "so_phuong": 23,
+        "so_dac_khu": 1,
+        "bien_so": [
+            "43",
+            "92"
+        ]
+    },
+    {
+        "ma": "quang-ngai",
+        "ten": "Quảng Ngãi",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Quảng Ngãi",
+            "Kon Tum"
+        ],
+        "dien_tich_km2": 14832.55,
+        "dan_so_tb_2024": 1861700,
+        "so_xa": 86,
+        "so_phuong": 9,
+        "so_dac_khu": 1,
+        "bien_so": [
+            "76",
+            "82"
+        ]
+    },
+    {
+        "ma": "gia-lai",
+        "ten": "Gia Lai",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Gia Lai",
+            "Bình Định"
+        ],
+        "dien_tich_km2": 21576.53,
+        "dan_so_tb_2024": 3153400,
+        "so_xa": 110,
+        "so_phuong": 25,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "77",
+            "81"
+        ]
+    },
+    {
+        "ma": "khanh-hoa",
+        "ten": "Khánh Hòa",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Khánh Hòa",
+            "Ninh Thuận"
+        ],
+        "dien_tich_km2": 8555.86,
+        "dan_so_tb_2024": 1882000,
+        "so_xa": 48,
+        "so_phuong": 16,
+        "so_dac_khu": 1,
+        "bien_so": [
+            "79",
+            "85"
+        ]
+    },
+    {
+        "ma": "lam-dong",
+        "ten": "Lâm Đồng",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Lâm Đồng",
+            "Đắk Nông",
+            "Bình Thuận"
+        ],
+        "dien_tich_km2": 24233.07,
+        "dan_so_tb_2024": 3324400,
+        "so_xa": 103,
+        "so_phuong": 20,
+        "so_dac_khu": 1,
+        "bien_so": [
+            "48",
+            "49",
+            "86"
+        ]
+    },
+    {
+        "ma": "dak-lak",
+        "ten": "Đắk Lắk",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Đắk Lắk",
+            "Phú Yên"
+        ],
+        "dien_tich_km2": 18096.4,
+        "dan_so_tb_2024": 2831400,
+        "so_xa": 88,
+        "so_phuong": 14,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "47",
+            "78"
+        ]
+    },
+    {
+        "ma": "ho-chi-minh",
+        "ten": "TP. Hồ Chí Minh",
+        "loai_hien_nay": "thành phố trực thuộc trung ương",
+        "loai_01_07_2025": "thành phố trực thuộc trung ương",
+        "gop_tu": [
+            "TP. Hồ Chí Minh",
+            "Bình Dương",
+            "Bà Rịa – Vũng Tàu"
+        ],
+        "dien_tich_km2": 6772.59,
+        "dan_so_tb_2024": 13608800,
+        "so_xa": 54,
+        "so_phuong": 113,
+        "so_dac_khu": 1,
+        "bien_so": [
+            "41",
+            "50",
+            "51",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "57",
+            "58",
+            "59",
+            "61",
+            "72"
+        ]
+    },
+    {
+        "ma": "dong-nai",
+        "ten": "Đồng Nai",
+        "loai_hien_nay": "thành phố trực thuộc trung ương",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Đồng Nai",
+            "Bình Phước"
+        ],
+        "dien_tich_km2": 12737.18,
+        "dan_so_tb_2024": 4427700,
+        "so_xa": 72,
+        "so_phuong": 23,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "39",
+            "60",
+            "93"
+        ]
+    },
+    {
+        "ma": "tay-ninh",
+        "ten": "Tây Ninh",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Tây Ninh",
+            "Long An"
+        ],
+        "dien_tich_km2": 8536.44,
+        "dan_so_tb_2024": 2959000,
+        "so_xa": 82,
+        "so_phuong": 14,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "62",
+            "70"
+        ]
+    },
+    {
+        "ma": "can-tho",
+        "ten": "Cần Thơ",
+        "loai_hien_nay": "thành phố trực thuộc trung ương",
+        "loai_01_07_2025": "thành phố trực thuộc trung ương",
+        "gop_tu": [
+            "Cần Thơ",
+            "Sóc Trăng",
+            "Hậu Giang"
+        ],
+        "dien_tich_km2": 6360.83,
+        "dan_so_tb_2024": 3207000,
+        "so_xa": 72,
+        "so_phuong": 31,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "65",
+            "83",
+            "95"
+        ]
+    },
+    {
+        "ma": "vinh-long",
+        "ten": "Vĩnh Long",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Vĩnh Long",
+            "Bến Tre",
+            "Trà Vinh"
+        ],
+        "dien_tich_km2": 6296.2,
+        "dan_so_tb_2024": 3367500,
+        "so_xa": 105,
+        "so_phuong": 19,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "64",
+            "71",
+            "84"
+        ]
+    },
+    {
+        "ma": "dong-thap",
+        "ten": "Đồng Tháp",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Đồng Tháp",
+            "Tiền Giang"
+        ],
+        "dien_tich_km2": 5938.64,
+        "dan_so_tb_2024": 3397200,
+        "so_xa": 82,
+        "so_phuong": 20,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "63",
+            "66"
+        ]
+    },
+    {
+        "ma": "ca-mau",
+        "ten": "Cà Mau",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "Cà Mau",
+            "Bạc Liêu"
+        ],
+        "dien_tich_km2": 7942.39,
+        "dan_so_tb_2024": 2140700,
+        "so_xa": 55,
+        "so_phuong": 9,
+        "so_dac_khu": 0,
+        "bien_so": [
+            "69",
+            "94"
+        ]
+    },
+    {
+        "ma": "an-giang",
+        "ten": "An Giang",
+        "loai_hien_nay": "tỉnh",
+        "loai_01_07_2025": "tỉnh",
+        "gop_tu": [
+            "An Giang",
+            "Kiên Giang"
+        ],
+        "dien_tich_km2": 9888.91,
+        "dan_so_tb_2024": 3679300,
+        "so_xa": 85,
+        "so_phuong": 14,
+        "so_dac_khu": 3,
+        "bien_so": [
+            "67",
+            "68"
+        ]
+    }
+]

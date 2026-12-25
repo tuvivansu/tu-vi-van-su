@@ -1,0 +1,4178 @@
+[
+    {
+        "ten": "Châu Đốc",
+        "loai": "thành phố",
+        "tinh_cu": "An Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Long Xuyên",
+        "loai": "thành phố",
+        "tinh_cu": "An Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Tân Châu",
+        "loai": "thị xã",
+        "tinh_cu": "An Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Tịnh Biên",
+        "loai": "thị xã",
+        "tinh_cu": "An Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "An Phú",
+        "loai": "huyện",
+        "tinh_cu": "An Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Châu Phú",
+        "loai": "huyện",
+        "tinh_cu": "An Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Châu Thành",
+        "loai": "huyện",
+        "tinh_cu": "An Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Chợ Mới",
+        "loai": "huyện",
+        "tinh_cu": "An Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Phú Tân",
+        "loai": "huyện",
+        "tinh_cu": "An Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Thoại Sơn",
+        "loai": "huyện",
+        "tinh_cu": "An Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Tri Tôn",
+        "loai": "huyện",
+        "tinh_cu": "An Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Bà Rịa",
+        "loai": "thành phố",
+        "tinh_cu": "Bà Rịa – Vũng Tàu",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Phú Mỹ",
+        "loai": "thành phố",
+        "tinh_cu": "Bà Rịa – Vũng Tàu",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Vũng Tàu",
+        "loai": "thành phố",
+        "tinh_cu": "Bà Rịa – Vũng Tàu",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Châu Đức",
+        "loai": "huyện",
+        "tinh_cu": "Bà Rịa – Vũng Tàu",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Côn Đảo",
+        "loai": "huyện",
+        "tinh_cu": "Bà Rịa – Vũng Tàu",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Long Đất",
+        "loai": "huyện",
+        "tinh_cu": "Bà Rịa – Vũng Tàu",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Xuyên Mộc",
+        "loai": "huyện",
+        "tinh_cu": "Bà Rịa – Vũng Tàu",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Bắc Giang",
+        "loai": "thành phố",
+        "tinh_cu": "Bắc Giang",
+        "nay_thuoc_tinh": "Bắc Ninh"
+    },
+    {
+        "ten": "Chũ",
+        "loai": "thị xã",
+        "tinh_cu": "Bắc Giang",
+        "nay_thuoc_tinh": "Bắc Ninh"
+    },
+    {
+        "ten": "Việt Yên",
+        "loai": "thị xã",
+        "tinh_cu": "Bắc Giang",
+        "nay_thuoc_tinh": "Bắc Ninh"
+    },
+    {
+        "ten": "Hiệp Hòa",
+        "loai": "huyện",
+        "tinh_cu": "Bắc Giang",
+        "nay_thuoc_tinh": "Bắc Ninh"
+    },
+    {
+        "ten": "Lạng Giang",
+        "loai": "huyện",
+        "tinh_cu": "Bắc Giang",
+        "nay_thuoc_tinh": "Bắc Ninh"
+    },
+    {
+        "ten": "Lục Nam",
+        "loai": "huyện",
+        "tinh_cu": "Bắc Giang",
+        "nay_thuoc_tinh": "Bắc Ninh"
+    },
+    {
+        "ten": "Lục Ngạn",
+        "loai": "huyện",
+        "tinh_cu": "Bắc Giang",
+        "nay_thuoc_tinh": "Bắc Ninh"
+    },
+    {
+        "ten": "Sơn Động",
+        "loai": "huyện",
+        "tinh_cu": "Bắc Giang",
+        "nay_thuoc_tinh": "Bắc Ninh"
+    },
+    {
+        "ten": "Tân Yên",
+        "loai": "huyện",
+        "tinh_cu": "Bắc Giang",
+        "nay_thuoc_tinh": "Bắc Ninh"
+    },
+    {
+        "ten": "Yên Thế",
+        "loai": "huyện",
+        "tinh_cu": "Bắc Giang",
+        "nay_thuoc_tinh": "Bắc Ninh"
+    },
+    {
+        "ten": "Bắc Kạn",
+        "loai": "thành phố",
+        "tinh_cu": "Bắc Kạn",
+        "nay_thuoc_tinh": "Thái Nguyên"
+    },
+    {
+        "ten": "Ba Bể",
+        "loai": "huyện",
+        "tinh_cu": "Bắc Kạn",
+        "nay_thuoc_tinh": "Thái Nguyên"
+    },
+    {
+        "ten": "Bạch Thông",
+        "loai": "huyện",
+        "tinh_cu": "Bắc Kạn",
+        "nay_thuoc_tinh": "Thái Nguyên"
+    },
+    {
+        "ten": "Chợ Đồn",
+        "loai": "huyện",
+        "tinh_cu": "Bắc Kạn",
+        "nay_thuoc_tinh": "Thái Nguyên"
+    },
+    {
+        "ten": "Chợ Mới",
+        "loai": "huyện",
+        "tinh_cu": "Bắc Kạn",
+        "nay_thuoc_tinh": "Thái Nguyên"
+    },
+    {
+        "ten": "Na Rì",
+        "loai": "huyện",
+        "tinh_cu": "Bắc Kạn",
+        "nay_thuoc_tinh": "Thái Nguyên"
+    },
+    {
+        "ten": "Ngân Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Bắc Kạn",
+        "nay_thuoc_tinh": "Thái Nguyên"
+    },
+    {
+        "ten": "Pác Nặm",
+        "loai": "huyện",
+        "tinh_cu": "Bắc Kạn",
+        "nay_thuoc_tinh": "Thái Nguyên"
+    },
+    {
+        "ten": "Bạc Liêu",
+        "loai": "thành phố",
+        "tinh_cu": "Bạc Liêu",
+        "nay_thuoc_tinh": "Cà Mau"
+    },
+    {
+        "ten": "Giá Rai",
+        "loai": "thị xã",
+        "tinh_cu": "Bạc Liêu",
+        "nay_thuoc_tinh": "Cà Mau"
+    },
+    {
+        "ten": "Đông Hải",
+        "loai": "huyện",
+        "tinh_cu": "Bạc Liêu",
+        "nay_thuoc_tinh": "Cà Mau"
+    },
+    {
+        "ten": "Hòa Bình",
+        "loai": "huyện",
+        "tinh_cu": "Bạc Liêu",
+        "nay_thuoc_tinh": "Cà Mau"
+    },
+    {
+        "ten": "Hồng Dân",
+        "loai": "huyện",
+        "tinh_cu": "Bạc Liêu",
+        "nay_thuoc_tinh": "Cà Mau"
+    },
+    {
+        "ten": "Phước Long",
+        "loai": "huyện",
+        "tinh_cu": "Bạc Liêu",
+        "nay_thuoc_tinh": "Cà Mau"
+    },
+    {
+        "ten": "Vĩnh Lợi",
+        "loai": "huyện",
+        "tinh_cu": "Bạc Liêu",
+        "nay_thuoc_tinh": "Cà Mau"
+    },
+    {
+        "ten": "Bắc Ninh",
+        "loai": "thành phố",
+        "tinh_cu": "Bắc Ninh",
+        "nay_thuoc_tinh": "Bắc Ninh"
+    },
+    {
+        "ten": "Từ Sơn",
+        "loai": "thành phố",
+        "tinh_cu": "Bắc Ninh",
+        "nay_thuoc_tinh": "Bắc Ninh"
+    },
+    {
+        "ten": "Quế Võ",
+        "loai": "thị xã",
+        "tinh_cu": "Bắc Ninh",
+        "nay_thuoc_tinh": "Bắc Ninh"
+    },
+    {
+        "ten": "Thuận Thành",
+        "loai": "thị xã",
+        "tinh_cu": "Bắc Ninh",
+        "nay_thuoc_tinh": "Bắc Ninh"
+    },
+    {
+        "ten": "Gia Bình",
+        "loai": "huyện",
+        "tinh_cu": "Bắc Ninh",
+        "nay_thuoc_tinh": "Bắc Ninh"
+    },
+    {
+        "ten": "Lương Tài",
+        "loai": "huyện",
+        "tinh_cu": "Bắc Ninh",
+        "nay_thuoc_tinh": "Bắc Ninh"
+    },
+    {
+        "ten": "Tiên Du",
+        "loai": "huyện",
+        "tinh_cu": "Bắc Ninh",
+        "nay_thuoc_tinh": "Bắc Ninh"
+    },
+    {
+        "ten": "Yên Phong",
+        "loai": "huyện",
+        "tinh_cu": "Bắc Ninh",
+        "nay_thuoc_tinh": "Bắc Ninh"
+    },
+    {
+        "ten": "Bến Tre",
+        "loai": "thành phố",
+        "tinh_cu": "Bến Tre",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Ba Tri",
+        "loai": "huyện",
+        "tinh_cu": "Bến Tre",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Bình Đại",
+        "loai": "huyện",
+        "tinh_cu": "Bến Tre",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Châu Thành",
+        "loai": "huyện",
+        "tinh_cu": "Bến Tre",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Chợ Lách",
+        "loai": "huyện",
+        "tinh_cu": "Bến Tre",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Giồng Trôm",
+        "loai": "huyện",
+        "tinh_cu": "Bến Tre",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Mỏ Cày Bắc",
+        "loai": "huyện",
+        "tinh_cu": "Bến Tre",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Mỏ Cày Nam",
+        "loai": "huyện",
+        "tinh_cu": "Bến Tre",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Thạnh Phú",
+        "loai": "huyện",
+        "tinh_cu": "Bến Tre",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Quy Nhơn",
+        "loai": "thành phố",
+        "tinh_cu": "Bình Định",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "An Nhơn",
+        "loai": "thị xã",
+        "tinh_cu": "Bình Định",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Hoài Nhơn",
+        "loai": "thị xã",
+        "tinh_cu": "Bình Định",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "An Lão",
+        "loai": "huyện",
+        "tinh_cu": "Bình Định",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Hoài Ân",
+        "loai": "huyện",
+        "tinh_cu": "Bình Định",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Phù Cát",
+        "loai": "huyện",
+        "tinh_cu": "Bình Định",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Phù Mỹ",
+        "loai": "huyện",
+        "tinh_cu": "Bình Định",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Tây Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Bình Định",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Tuy Phước",
+        "loai": "huyện",
+        "tinh_cu": "Bình Định",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Vân Canh",
+        "loai": "huyện",
+        "tinh_cu": "Bình Định",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Vĩnh Thạnh",
+        "loai": "huyện",
+        "tinh_cu": "Bình Định",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Bến Cát",
+        "loai": "thành phố",
+        "tinh_cu": "Bình Dương",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Dĩ An",
+        "loai": "thành phố",
+        "tinh_cu": "Bình Dương",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Tân Uyên",
+        "loai": "thành phố",
+        "tinh_cu": "Bình Dương",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Thủ Dầu Một",
+        "loai": "thành phố",
+        "tinh_cu": "Bình Dương",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Thuận An",
+        "loai": "thành phố",
+        "tinh_cu": "Bình Dương",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Bắc Tân Uyên",
+        "loai": "huyện",
+        "tinh_cu": "Bình Dương",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Bàu Bàng",
+        "loai": "huyện",
+        "tinh_cu": "Bình Dương",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Dầu Tiếng",
+        "loai": "huyện",
+        "tinh_cu": "Bình Dương",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Phú Giáo",
+        "loai": "huyện",
+        "tinh_cu": "Bình Dương",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Đồng Xoài",
+        "loai": "thành phố",
+        "tinh_cu": "Bình Phước",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Bình Long",
+        "loai": "thị xã",
+        "tinh_cu": "Bình Phước",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Chơn Thành",
+        "loai": "thị xã",
+        "tinh_cu": "Bình Phước",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Phước Long",
+        "loai": "thị xã",
+        "tinh_cu": "Bình Phước",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Bù Đăng",
+        "loai": "huyện",
+        "tinh_cu": "Bình Phước",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Bù Đốp",
+        "loai": "huyện",
+        "tinh_cu": "Bình Phước",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Bù Gia Mập",
+        "loai": "huyện",
+        "tinh_cu": "Bình Phước",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Đồng Phú",
+        "loai": "huyện",
+        "tinh_cu": "Bình Phước",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Hớn Quản",
+        "loai": "huyện",
+        "tinh_cu": "Bình Phước",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Lộc Ninh",
+        "loai": "huyện",
+        "tinh_cu": "Bình Phước",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Phú Riềng",
+        "loai": "huyện",
+        "tinh_cu": "Bình Phước",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Phan Thiết",
+        "loai": "thành phố",
+        "tinh_cu": "Bình Thuận",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "La Gi",
+        "loai": "thị xã",
+        "tinh_cu": "Bình Thuận",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Bắc Bình",
+        "loai": "huyện",
+        "tinh_cu": "Bình Thuận",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Đức Linh",
+        "loai": "huyện",
+        "tinh_cu": "Bình Thuận",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Hàm Tân",
+        "loai": "huyện",
+        "tinh_cu": "Bình Thuận",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Hàm Thuận Bắc",
+        "loai": "huyện",
+        "tinh_cu": "Bình Thuận",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Hàm Thuận Nam",
+        "loai": "huyện",
+        "tinh_cu": "Bình Thuận",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Phú Quý",
+        "loai": "huyện",
+        "tinh_cu": "Bình Thuận",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Tánh Linh",
+        "loai": "huyện",
+        "tinh_cu": "Bình Thuận",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Tuy Phong",
+        "loai": "huyện",
+        "tinh_cu": "Bình Thuận",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Cà Mau",
+        "loai": "thành phố",
+        "tinh_cu": "Cà Mau",
+        "nay_thuoc_tinh": "Cà Mau"
+    },
+    {
+        "ten": "Cái Nước",
+        "loai": "huyện",
+        "tinh_cu": "Cà Mau",
+        "nay_thuoc_tinh": "Cà Mau"
+    },
+    {
+        "ten": "Đầm Dơi",
+        "loai": "huyện",
+        "tinh_cu": "Cà Mau",
+        "nay_thuoc_tinh": "Cà Mau"
+    },
+    {
+        "ten": "Năm Căn",
+        "loai": "huyện",
+        "tinh_cu": "Cà Mau",
+        "nay_thuoc_tinh": "Cà Mau"
+    },
+    {
+        "ten": "Ngọc Hiển",
+        "loai": "huyện",
+        "tinh_cu": "Cà Mau",
+        "nay_thuoc_tinh": "Cà Mau"
+    },
+    {
+        "ten": "Phú Tân",
+        "loai": "huyện",
+        "tinh_cu": "Cà Mau",
+        "nay_thuoc_tinh": "Cà Mau"
+    },
+    {
+        "ten": "Thới Bình",
+        "loai": "huyện",
+        "tinh_cu": "Cà Mau",
+        "nay_thuoc_tinh": "Cà Mau"
+    },
+    {
+        "ten": "Trần Văn Thời",
+        "loai": "huyện",
+        "tinh_cu": "Cà Mau",
+        "nay_thuoc_tinh": "Cà Mau"
+    },
+    {
+        "ten": "U Minh",
+        "loai": "huyện",
+        "tinh_cu": "Cà Mau",
+        "nay_thuoc_tinh": "Cà Mau"
+    },
+    {
+        "ten": "Bình Thủy",
+        "loai": "quận",
+        "tinh_cu": "Cần Thơ",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Cái Răng",
+        "loai": "quận",
+        "tinh_cu": "Cần Thơ",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Ninh Kiều",
+        "loai": "quận",
+        "tinh_cu": "Cần Thơ",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Ô Môn",
+        "loai": "quận",
+        "tinh_cu": "Cần Thơ",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Thốt Nốt",
+        "loai": "quận",
+        "tinh_cu": "Cần Thơ",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Cờ Đỏ",
+        "loai": "huyện",
+        "tinh_cu": "Cần Thơ",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Phong Điền",
+        "loai": "huyện",
+        "tinh_cu": "Cần Thơ",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Thới Lai",
+        "loai": "huyện",
+        "tinh_cu": "Cần Thơ",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Vĩnh Thạnh",
+        "loai": "huyện",
+        "tinh_cu": "Cần Thơ",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Cao Bằng",
+        "loai": "thành phố",
+        "tinh_cu": "Cao Bằng",
+        "nay_thuoc_tinh": "Cao Bằng"
+    },
+    {
+        "ten": "Bảo Lạc",
+        "loai": "huyện",
+        "tinh_cu": "Cao Bằng",
+        "nay_thuoc_tinh": "Cao Bằng"
+    },
+    {
+        "ten": "Bảo Lâm",
+        "loai": "huyện",
+        "tinh_cu": "Cao Bằng",
+        "nay_thuoc_tinh": "Cao Bằng"
+    },
+    {
+        "ten": "Hạ Lang",
+        "loai": "huyện",
+        "tinh_cu": "Cao Bằng",
+        "nay_thuoc_tinh": "Cao Bằng"
+    },
+    {
+        "ten": "Hà Quảng",
+        "loai": "huyện",
+        "tinh_cu": "Cao Bằng",
+        "nay_thuoc_tinh": "Cao Bằng"
+    },
+    {
+        "ten": "Hòa An",
+        "loai": "huyện",
+        "tinh_cu": "Cao Bằng",
+        "nay_thuoc_tinh": "Cao Bằng"
+    },
+    {
+        "ten": "Nguyên Bình",
+        "loai": "huyện",
+        "tinh_cu": "Cao Bằng",
+        "nay_thuoc_tinh": "Cao Bằng"
+    },
+    {
+        "ten": "Quảng Hòa",
+        "loai": "huyện",
+        "tinh_cu": "Cao Bằng",
+        "nay_thuoc_tinh": "Cao Bằng"
+    },
+    {
+        "ten": "Thạch An",
+        "loai": "huyện",
+        "tinh_cu": "Cao Bằng",
+        "nay_thuoc_tinh": "Cao Bằng"
+    },
+    {
+        "ten": "Trùng Khánh",
+        "loai": "huyện",
+        "tinh_cu": "Cao Bằng",
+        "nay_thuoc_tinh": "Cao Bằng"
+    },
+    {
+        "ten": "Cẩm Lệ",
+        "loai": "quận",
+        "tinh_cu": "Đà Nẵng",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Hải Châu",
+        "loai": "quận",
+        "tinh_cu": "Đà Nẵng",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Liên Chiểu",
+        "loai": "quận",
+        "tinh_cu": "Đà Nẵng",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Ngũ Hành Sơn",
+        "loai": "quận",
+        "tinh_cu": "Đà Nẵng",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Sơn Trà",
+        "loai": "quận",
+        "tinh_cu": "Đà Nẵng",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Thanh Khê",
+        "loai": "quận",
+        "tinh_cu": "Đà Nẵng",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Hòa Vang",
+        "loai": "huyện",
+        "tinh_cu": "Đà Nẵng",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Hoàng Sa",
+        "loai": "huyện",
+        "tinh_cu": "Đà Nẵng",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Buôn Ma Thuột",
+        "loai": "thành phố",
+        "tinh_cu": "Đắk Lắk",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Buôn Hồ",
+        "loai": "thị xã",
+        "tinh_cu": "Đắk Lắk",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Buôn Đôn",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Lắk",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Cư Kuin",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Lắk",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Cư M'gar",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Lắk",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Ea H'leo",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Lắk",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Ea Kar",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Lắk",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Ea Súp",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Lắk",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Krông Ana",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Lắk",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Krông Bông",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Lắk",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Krông Búk",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Lắk",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Krông Năng",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Lắk",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Krông Pắc",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Lắk",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Lắk",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Lắk",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "M'Drắk",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Lắk",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Gia Nghĩa",
+        "loai": "thành phố",
+        "tinh_cu": "Đắk Nông",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Cư Jút",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Nông",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Đắk Glong",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Nông",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Đắk Mil",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Nông",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Đắk R'lấp",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Nông",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Đắk Song",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Nông",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Krông Nô",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Nông",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Tuy Đức",
+        "loai": "huyện",
+        "tinh_cu": "Đắk Nông",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Điện Biên Phủ",
+        "loai": "thành phố",
+        "tinh_cu": "Điện Biên",
+        "nay_thuoc_tinh": "Điện Biên"
+    },
+    {
+        "ten": "Mường Lay",
+        "loai": "thị xã",
+        "tinh_cu": "Điện Biên",
+        "nay_thuoc_tinh": "Điện Biên"
+    },
+    {
+        "ten": "Điện Biên",
+        "loai": "huyện",
+        "tinh_cu": "Điện Biên",
+        "nay_thuoc_tinh": "Điện Biên"
+    },
+    {
+        "ten": "Điện Biên Đông",
+        "loai": "huyện",
+        "tinh_cu": "Điện Biên",
+        "nay_thuoc_tinh": "Điện Biên"
+    },
+    {
+        "ten": "Mường Ảng",
+        "loai": "huyện",
+        "tinh_cu": "Điện Biên",
+        "nay_thuoc_tinh": "Điện Biên"
+    },
+    {
+        "ten": "Mường Chà",
+        "loai": "huyện",
+        "tinh_cu": "Điện Biên",
+        "nay_thuoc_tinh": "Điện Biên"
+    },
+    {
+        "ten": "Mường Nhé",
+        "loai": "huyện",
+        "tinh_cu": "Điện Biên",
+        "nay_thuoc_tinh": "Điện Biên"
+    },
+    {
+        "ten": "Nậm Pồ",
+        "loai": "huyện",
+        "tinh_cu": "Điện Biên",
+        "nay_thuoc_tinh": "Điện Biên"
+    },
+    {
+        "ten": "Tủa Chùa",
+        "loai": "huyện",
+        "tinh_cu": "Điện Biên",
+        "nay_thuoc_tinh": "Điện Biên"
+    },
+    {
+        "ten": "Tuần Giáo",
+        "loai": "huyện",
+        "tinh_cu": "Điện Biên",
+        "nay_thuoc_tinh": "Điện Biên"
+    },
+    {
+        "ten": "Biên Hòa",
+        "loai": "thành phố",
+        "tinh_cu": "Đồng Nai",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Long Khánh",
+        "loai": "thành phố",
+        "tinh_cu": "Đồng Nai",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Cẩm Mỹ",
+        "loai": "huyện",
+        "tinh_cu": "Đồng Nai",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Định Quán",
+        "loai": "huyện",
+        "tinh_cu": "Đồng Nai",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Long Thành",
+        "loai": "huyện",
+        "tinh_cu": "Đồng Nai",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Nhơn Trạch",
+        "loai": "huyện",
+        "tinh_cu": "Đồng Nai",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Tân Phú",
+        "loai": "huyện",
+        "tinh_cu": "Đồng Nai",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Thống Nhất",
+        "loai": "huyện",
+        "tinh_cu": "Đồng Nai",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Trảng Bom",
+        "loai": "huyện",
+        "tinh_cu": "Đồng Nai",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Vĩnh Cửu",
+        "loai": "huyện",
+        "tinh_cu": "Đồng Nai",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Xuân Lộc",
+        "loai": "huyện",
+        "tinh_cu": "Đồng Nai",
+        "nay_thuoc_tinh": "Đồng Nai"
+    },
+    {
+        "ten": "Cao Lãnh",
+        "loai": "thành phố",
+        "tinh_cu": "Đồng Tháp",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Hồng Ngự",
+        "loai": "thành phố",
+        "tinh_cu": "Đồng Tháp",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Sa Đéc",
+        "loai": "thành phố",
+        "tinh_cu": "Đồng Tháp",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Cao Lãnh",
+        "loai": "huyện",
+        "tinh_cu": "Đồng Tháp",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Châu Thành",
+        "loai": "huyện",
+        "tinh_cu": "Đồng Tháp",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Hồng Ngự",
+        "loai": "huyện",
+        "tinh_cu": "Đồng Tháp",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Lai Vung",
+        "loai": "huyện",
+        "tinh_cu": "Đồng Tháp",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Lấp Vò",
+        "loai": "huyện",
+        "tinh_cu": "Đồng Tháp",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Tam Nông",
+        "loai": "huyện",
+        "tinh_cu": "Đồng Tháp",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Tân Hồng",
+        "loai": "huyện",
+        "tinh_cu": "Đồng Tháp",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Thanh Bình",
+        "loai": "huyện",
+        "tinh_cu": "Đồng Tháp",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Tháp Mười",
+        "loai": "huyện",
+        "tinh_cu": "Đồng Tháp",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Pleiku",
+        "loai": "thành phố",
+        "tinh_cu": "Gia Lai",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "An Khê",
+        "loai": "thị xã",
+        "tinh_cu": "Gia Lai",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Ayun Pa",
+        "loai": "thị xã",
+        "tinh_cu": "Gia Lai",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Chư Păh",
+        "loai": "huyện",
+        "tinh_cu": "Gia Lai",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Chư Prông",
+        "loai": "huyện",
+        "tinh_cu": "Gia Lai",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Chư Pưh",
+        "loai": "huyện",
+        "tinh_cu": "Gia Lai",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Chư Sê",
+        "loai": "huyện",
+        "tinh_cu": "Gia Lai",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Đak Đoa",
+        "loai": "huyện",
+        "tinh_cu": "Gia Lai",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Đak Pơ",
+        "loai": "huyện",
+        "tinh_cu": "Gia Lai",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Đức Cơ",
+        "loai": "huyện",
+        "tinh_cu": "Gia Lai",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Ia Grai",
+        "loai": "huyện",
+        "tinh_cu": "Gia Lai",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Ia Pa",
+        "loai": "huyện",
+        "tinh_cu": "Gia Lai",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Kbang",
+        "loai": "huyện",
+        "tinh_cu": "Gia Lai",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Kông Chro",
+        "loai": "huyện",
+        "tinh_cu": "Gia Lai",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Krông Pa",
+        "loai": "huyện",
+        "tinh_cu": "Gia Lai",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Mang Yang",
+        "loai": "huyện",
+        "tinh_cu": "Gia Lai",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Phú Thiện",
+        "loai": "huyện",
+        "tinh_cu": "Gia Lai",
+        "nay_thuoc_tinh": "Gia Lai"
+    },
+    {
+        "ten": "Hà Giang",
+        "loai": "thành phố",
+        "tinh_cu": "Hà Giang",
+        "nay_thuoc_tinh": "Tuyên Quang"
+    },
+    {
+        "ten": "Bắc Mê",
+        "loai": "huyện",
+        "tinh_cu": "Hà Giang",
+        "nay_thuoc_tinh": "Tuyên Quang"
+    },
+    {
+        "ten": "Bắc Quang",
+        "loai": "huyện",
+        "tinh_cu": "Hà Giang",
+        "nay_thuoc_tinh": "Tuyên Quang"
+    },
+    {
+        "ten": "Đồng Văn",
+        "loai": "huyện",
+        "tinh_cu": "Hà Giang",
+        "nay_thuoc_tinh": "Tuyên Quang"
+    },
+    {
+        "ten": "Hoàng Su Phì",
+        "loai": "huyện",
+        "tinh_cu": "Hà Giang",
+        "nay_thuoc_tinh": "Tuyên Quang"
+    },
+    {
+        "ten": "Mèo Vạc",
+        "loai": "huyện",
+        "tinh_cu": "Hà Giang",
+        "nay_thuoc_tinh": "Tuyên Quang"
+    },
+    {
+        "ten": "Quản Bạ",
+        "loai": "huyện",
+        "tinh_cu": "Hà Giang",
+        "nay_thuoc_tinh": "Tuyên Quang"
+    },
+    {
+        "ten": "Quang Bình",
+        "loai": "huyện",
+        "tinh_cu": "Hà Giang",
+        "nay_thuoc_tinh": "Tuyên Quang"
+    },
+    {
+        "ten": "Vị Xuyên",
+        "loai": "huyện",
+        "tinh_cu": "Hà Giang",
+        "nay_thuoc_tinh": "Tuyên Quang"
+    },
+    {
+        "ten": "Xín Mần",
+        "loai": "huyện",
+        "tinh_cu": "Hà Giang",
+        "nay_thuoc_tinh": "Tuyên Quang"
+    },
+    {
+        "ten": "Yên Minh",
+        "loai": "huyện",
+        "tinh_cu": "Hà Giang",
+        "nay_thuoc_tinh": "Tuyên Quang"
+    },
+    {
+        "ten": "Phủ Lý",
+        "loai": "thành phố",
+        "tinh_cu": "Hà Nam",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Duy Tiên",
+        "loai": "thị xã",
+        "tinh_cu": "Hà Nam",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Kim Bảng",
+        "loai": "thị xã",
+        "tinh_cu": "Hà Nam",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Bình Lục",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nam",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Lý Nhân",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nam",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Thanh Liêm",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nam",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Ba Đình",
+        "loai": "quận",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Bắc Từ Liêm",
+        "loai": "quận",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Cầu Giấy",
+        "loai": "quận",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Đống Đa",
+        "loai": "quận",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Hà Đông",
+        "loai": "quận",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Hai Bà Trưng",
+        "loai": "quận",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Hoàn Kiếm",
+        "loai": "quận",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Hoàng Mai",
+        "loai": "quận",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Long Biên",
+        "loai": "quận",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Nam Từ Liêm",
+        "loai": "quận",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Tây Hồ",
+        "loai": "quận",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Thanh Xuân",
+        "loai": "quận",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Sơn Tây",
+        "loai": "thị xã",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Ba Vì",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Chương Mỹ",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Đan Phượng",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Đông Anh",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Gia Lâm",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Hoài Đức",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Mê Linh",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Mỹ Đức",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Phú Xuyên",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Phúc Thọ",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Quốc Oai",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Sóc Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Thạch Thất",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Thanh Oai",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Thanh Trì",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Thường Tín",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Ứng Hòa",
+        "loai": "huyện",
+        "tinh_cu": "Hà Nội",
+        "nay_thuoc_tinh": "Hà Nội"
+    },
+    {
+        "ten": "Hà Tĩnh",
+        "loai": "thành phố",
+        "tinh_cu": "Hà Tĩnh",
+        "nay_thuoc_tinh": "Hà Tĩnh"
+    },
+    {
+        "ten": "Hồng Lĩnh",
+        "loai": "thị xã",
+        "tinh_cu": "Hà Tĩnh",
+        "nay_thuoc_tinh": "Hà Tĩnh"
+    },
+    {
+        "ten": "Kỳ Anh",
+        "loai": "thị xã",
+        "tinh_cu": "Hà Tĩnh",
+        "nay_thuoc_tinh": "Hà Tĩnh"
+    },
+    {
+        "ten": "Cẩm Xuyên",
+        "loai": "huyện",
+        "tinh_cu": "Hà Tĩnh",
+        "nay_thuoc_tinh": "Hà Tĩnh"
+    },
+    {
+        "ten": "Can Lộc",
+        "loai": "huyện",
+        "tinh_cu": "Hà Tĩnh",
+        "nay_thuoc_tinh": "Hà Tĩnh"
+    },
+    {
+        "ten": "Đức Thọ",
+        "loai": "huyện",
+        "tinh_cu": "Hà Tĩnh",
+        "nay_thuoc_tinh": "Hà Tĩnh"
+    },
+    {
+        "ten": "Hương Khê",
+        "loai": "huyện",
+        "tinh_cu": "Hà Tĩnh",
+        "nay_thuoc_tinh": "Hà Tĩnh"
+    },
+    {
+        "ten": "Hương Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Hà Tĩnh",
+        "nay_thuoc_tinh": "Hà Tĩnh"
+    },
+    {
+        "ten": "Kỳ Anh",
+        "loai": "huyện",
+        "tinh_cu": "Hà Tĩnh",
+        "nay_thuoc_tinh": "Hà Tĩnh"
+    },
+    {
+        "ten": "Nghi Xuân",
+        "loai": "huyện",
+        "tinh_cu": "Hà Tĩnh",
+        "nay_thuoc_tinh": "Hà Tĩnh"
+    },
+    {
+        "ten": "Thạch Hà",
+        "loai": "huyện",
+        "tinh_cu": "Hà Tĩnh",
+        "nay_thuoc_tinh": "Hà Tĩnh"
+    },
+    {
+        "ten": "Vũ Quang",
+        "loai": "huyện",
+        "tinh_cu": "Hà Tĩnh",
+        "nay_thuoc_tinh": "Hà Tĩnh"
+    },
+    {
+        "ten": "Chí Linh",
+        "loai": "thành phố",
+        "tinh_cu": "Hải Dương",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Hải Dương",
+        "loai": "thành phố",
+        "tinh_cu": "Hải Dương",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Kinh Môn",
+        "loai": "thị xã",
+        "tinh_cu": "Hải Dương",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Bình Giang",
+        "loai": "huyện",
+        "tinh_cu": "Hải Dương",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Cẩm Giàng",
+        "loai": "huyện",
+        "tinh_cu": "Hải Dương",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Gia Lộc",
+        "loai": "huyện",
+        "tinh_cu": "Hải Dương",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Kim Thành",
+        "loai": "huyện",
+        "tinh_cu": "Hải Dương",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Nam Sách",
+        "loai": "huyện",
+        "tinh_cu": "Hải Dương",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Ninh Giang",
+        "loai": "huyện",
+        "tinh_cu": "Hải Dương",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Thanh Hà",
+        "loai": "huyện",
+        "tinh_cu": "Hải Dương",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Thanh Miện",
+        "loai": "huyện",
+        "tinh_cu": "Hải Dương",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Tứ Kỳ",
+        "loai": "huyện",
+        "tinh_cu": "Hải Dương",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Thủy Nguyên",
+        "loai": "thành phố",
+        "tinh_cu": "Hải Phòng",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "An Dương",
+        "loai": "quận",
+        "tinh_cu": "Hải Phòng",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Dương Kinh",
+        "loai": "quận",
+        "tinh_cu": "Hải Phòng",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Đồ Sơn",
+        "loai": "quận",
+        "tinh_cu": "Hải Phòng",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Hải An",
+        "loai": "quận",
+        "tinh_cu": "Hải Phòng",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Hồng Bàng",
+        "loai": "quận",
+        "tinh_cu": "Hải Phòng",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Kiến An",
+        "loai": "quận",
+        "tinh_cu": "Hải Phòng",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Lê Chân",
+        "loai": "quận",
+        "tinh_cu": "Hải Phòng",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Ngô Quyền",
+        "loai": "quận",
+        "tinh_cu": "Hải Phòng",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "An Lão",
+        "loai": "huyện",
+        "tinh_cu": "Hải Phòng",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Bạch Long Vĩ",
+        "loai": "huyện",
+        "tinh_cu": "Hải Phòng",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Cát Hải",
+        "loai": "huyện",
+        "tinh_cu": "Hải Phòng",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Kiến Thụy",
+        "loai": "huyện",
+        "tinh_cu": "Hải Phòng",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Tiên Lãng",
+        "loai": "huyện",
+        "tinh_cu": "Hải Phòng",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Vĩnh Bảo",
+        "loai": "huyện",
+        "tinh_cu": "Hải Phòng",
+        "nay_thuoc_tinh": "Hải Phòng"
+    },
+    {
+        "ten": "Ngã Bảy",
+        "loai": "thành phố",
+        "tinh_cu": "Hậu Giang",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Vị Thanh",
+        "loai": "thành phố",
+        "tinh_cu": "Hậu Giang",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Long Mỹ",
+        "loai": "thị xã",
+        "tinh_cu": "Hậu Giang",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Châu Thành",
+        "loai": "huyện",
+        "tinh_cu": "Hậu Giang",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Châu Thành A",
+        "loai": "huyện",
+        "tinh_cu": "Hậu Giang",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Long Mỹ",
+        "loai": "huyện",
+        "tinh_cu": "Hậu Giang",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Phụng Hiệp",
+        "loai": "huyện",
+        "tinh_cu": "Hậu Giang",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Vị Thủy",
+        "loai": "huyện",
+        "tinh_cu": "Hậu Giang",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Thủ Đức",
+        "loai": "thành phố",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Bình Tân",
+        "loai": "quận",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Bình Thạnh",
+        "loai": "quận",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Gò Vấp",
+        "loai": "quận",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Phú Nhuận",
+        "loai": "quận",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Quận 1",
+        "loai": "quận",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Quận 10",
+        "loai": "quận",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Quận 11",
+        "loai": "quận",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Quận 12",
+        "loai": "quận",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Quận 3",
+        "loai": "quận",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Quận 4",
+        "loai": "quận",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Quận 5",
+        "loai": "quận",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Quận 6",
+        "loai": "quận",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Quận 7",
+        "loai": "quận",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Quận 8",
+        "loai": "quận",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Tân Bình",
+        "loai": "quận",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Tân Phú",
+        "loai": "quận",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Bình Chánh",
+        "loai": "huyện",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Cần Giờ",
+        "loai": "huyện",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Củ Chi",
+        "loai": "huyện",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Hóc Môn",
+        "loai": "huyện",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Nhà Bè",
+        "loai": "huyện",
+        "tinh_cu": "TP. Hồ Chí Minh",
+        "nay_thuoc_tinh": "TP. Hồ Chí Minh"
+    },
+    {
+        "ten": "Hòa Bình",
+        "loai": "thành phố",
+        "tinh_cu": "Hòa Bình",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Cao Phong",
+        "loai": "huyện",
+        "tinh_cu": "Hòa Bình",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Đà Bắc",
+        "loai": "huyện",
+        "tinh_cu": "Hòa Bình",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Kim Bôi",
+        "loai": "huyện",
+        "tinh_cu": "Hòa Bình",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Lạc Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Hòa Bình",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Lạc Thủy",
+        "loai": "huyện",
+        "tinh_cu": "Hòa Bình",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Lương Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Hòa Bình",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Mai Châu",
+        "loai": "huyện",
+        "tinh_cu": "Hòa Bình",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Tân Lạc",
+        "loai": "huyện",
+        "tinh_cu": "Hòa Bình",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Yên Thủy",
+        "loai": "huyện",
+        "tinh_cu": "Hòa Bình",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Hưng Yên",
+        "loai": "thành phố",
+        "tinh_cu": "Hưng Yên",
+        "nay_thuoc_tinh": "Hưng Yên"
+    },
+    {
+        "ten": "Mỹ Hào",
+        "loai": "thị xã",
+        "tinh_cu": "Hưng Yên",
+        "nay_thuoc_tinh": "Hưng Yên"
+    },
+    {
+        "ten": "Ân Thi",
+        "loai": "huyện",
+        "tinh_cu": "Hưng Yên",
+        "nay_thuoc_tinh": "Hưng Yên"
+    },
+    {
+        "ten": "Khoái Châu",
+        "loai": "huyện",
+        "tinh_cu": "Hưng Yên",
+        "nay_thuoc_tinh": "Hưng Yên"
+    },
+    {
+        "ten": "Kim Động",
+        "loai": "huyện",
+        "tinh_cu": "Hưng Yên",
+        "nay_thuoc_tinh": "Hưng Yên"
+    },
+    {
+        "ten": "Phù Cừ",
+        "loai": "huyện",
+        "tinh_cu": "Hưng Yên",
+        "nay_thuoc_tinh": "Hưng Yên"
+    },
+    {
+        "ten": "Tiên Lữ",
+        "loai": "huyện",
+        "tinh_cu": "Hưng Yên",
+        "nay_thuoc_tinh": "Hưng Yên"
+    },
+    {
+        "ten": "Văn Giang",
+        "loai": "huyện",
+        "tinh_cu": "Hưng Yên",
+        "nay_thuoc_tinh": "Hưng Yên"
+    },
+    {
+        "ten": "Văn Lâm",
+        "loai": "huyện",
+        "tinh_cu": "Hưng Yên",
+        "nay_thuoc_tinh": "Hưng Yên"
+    },
+    {
+        "ten": "Yên Mỹ",
+        "loai": "huyện",
+        "tinh_cu": "Hưng Yên",
+        "nay_thuoc_tinh": "Hưng Yên"
+    },
+    {
+        "ten": "Cam Ranh",
+        "loai": "thành phố",
+        "tinh_cu": "Khánh Hòa",
+        "nay_thuoc_tinh": "Khánh Hòa"
+    },
+    {
+        "ten": "Nha Trang",
+        "loai": "thành phố",
+        "tinh_cu": "Khánh Hòa",
+        "nay_thuoc_tinh": "Khánh Hòa"
+    },
+    {
+        "ten": "Ninh Hòa",
+        "loai": "thị xã",
+        "tinh_cu": "Khánh Hòa",
+        "nay_thuoc_tinh": "Khánh Hòa"
+    },
+    {
+        "ten": "Cam Lâm",
+        "loai": "huyện",
+        "tinh_cu": "Khánh Hòa",
+        "nay_thuoc_tinh": "Khánh Hòa"
+    },
+    {
+        "ten": "Diên Khánh",
+        "loai": "huyện",
+        "tinh_cu": "Khánh Hòa",
+        "nay_thuoc_tinh": "Khánh Hòa"
+    },
+    {
+        "ten": "Khánh Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Khánh Hòa",
+        "nay_thuoc_tinh": "Khánh Hòa"
+    },
+    {
+        "ten": "Khánh Vĩnh",
+        "loai": "huyện",
+        "tinh_cu": "Khánh Hòa",
+        "nay_thuoc_tinh": "Khánh Hòa"
+    },
+    {
+        "ten": "Trường Sa",
+        "loai": "huyện",
+        "tinh_cu": "Khánh Hòa",
+        "nay_thuoc_tinh": "Khánh Hòa"
+    },
+    {
+        "ten": "Vạn Ninh",
+        "loai": "huyện",
+        "tinh_cu": "Khánh Hòa",
+        "nay_thuoc_tinh": "Khánh Hòa"
+    },
+    {
+        "ten": "Hà Tiên",
+        "loai": "thành phố",
+        "tinh_cu": "Kiên Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Phú Quốc",
+        "loai": "thành phố",
+        "tinh_cu": "Kiên Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Rạch Giá",
+        "loai": "thành phố",
+        "tinh_cu": "Kiên Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "An Biên",
+        "loai": "huyện",
+        "tinh_cu": "Kiên Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "An Minh",
+        "loai": "huyện",
+        "tinh_cu": "Kiên Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Châu Thành",
+        "loai": "huyện",
+        "tinh_cu": "Kiên Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Giang Thành",
+        "loai": "huyện",
+        "tinh_cu": "Kiên Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Giồng Riềng",
+        "loai": "huyện",
+        "tinh_cu": "Kiên Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Gò Quao",
+        "loai": "huyện",
+        "tinh_cu": "Kiên Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Hòn Đất",
+        "loai": "huyện",
+        "tinh_cu": "Kiên Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Kiên Hải",
+        "loai": "huyện",
+        "tinh_cu": "Kiên Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Kiên Lương",
+        "loai": "huyện",
+        "tinh_cu": "Kiên Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Tân Hiệp",
+        "loai": "huyện",
+        "tinh_cu": "Kiên Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "U Minh Thượng",
+        "loai": "huyện",
+        "tinh_cu": "Kiên Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Vĩnh Thuận",
+        "loai": "huyện",
+        "tinh_cu": "Kiên Giang",
+        "nay_thuoc_tinh": "An Giang"
+    },
+    {
+        "ten": "Kon Tum",
+        "loai": "thành phố",
+        "tinh_cu": "Kon Tum",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Đăk Glei",
+        "loai": "huyện",
+        "tinh_cu": "Kon Tum",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Đăk Hà",
+        "loai": "huyện",
+        "tinh_cu": "Kon Tum",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Đăk Tô",
+        "loai": "huyện",
+        "tinh_cu": "Kon Tum",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Ia H'Drai",
+        "loai": "huyện",
+        "tinh_cu": "Kon Tum",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Kon Plông",
+        "loai": "huyện",
+        "tinh_cu": "Kon Tum",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Kon Rẫy",
+        "loai": "huyện",
+        "tinh_cu": "Kon Tum",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Ngọc Hồi",
+        "loai": "huyện",
+        "tinh_cu": "Kon Tum",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Sa Thầy",
+        "loai": "huyện",
+        "tinh_cu": "Kon Tum",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Tu Mơ Rông",
+        "loai": "huyện",
+        "tinh_cu": "Kon Tum",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Lai Châu",
+        "loai": "thành phố",
+        "tinh_cu": "Lai Châu",
+        "nay_thuoc_tinh": "Lai Châu"
+    },
+    {
+        "ten": "Mường Tè",
+        "loai": "huyện",
+        "tinh_cu": "Lai Châu",
+        "nay_thuoc_tinh": "Lai Châu"
+    },
+    {
+        "ten": "Nậm Nhùn",
+        "loai": "huyện",
+        "tinh_cu": "Lai Châu",
+        "nay_thuoc_tinh": "Lai Châu"
+    },
+    {
+        "ten": "Phong Thổ",
+        "loai": "huyện",
+        "tinh_cu": "Lai Châu",
+        "nay_thuoc_tinh": "Lai Châu"
+    },
+    {
+        "ten": "Sìn Hồ",
+        "loai": "huyện",
+        "tinh_cu": "Lai Châu",
+        "nay_thuoc_tinh": "Lai Châu"
+    },
+    {
+        "ten": "Tam Đường",
+        "loai": "huyện",
+        "tinh_cu": "Lai Châu",
+        "nay_thuoc_tinh": "Lai Châu"
+    },
+    {
+        "ten": "Tân Uyên",
+        "loai": "huyện",
+        "tinh_cu": "Lai Châu",
+        "nay_thuoc_tinh": "Lai Châu"
+    },
+    {
+        "ten": "Than Uyên",
+        "loai": "huyện",
+        "tinh_cu": "Lai Châu",
+        "nay_thuoc_tinh": "Lai Châu"
+    },
+    {
+        "ten": "Bảo Lộc",
+        "loai": "thành phố",
+        "tinh_cu": "Lâm Đồng",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Đà Lạt",
+        "loai": "thành phố",
+        "tinh_cu": "Lâm Đồng",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Bảo Lâm",
+        "loai": "huyện",
+        "tinh_cu": "Lâm Đồng",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Di Linh",
+        "loai": "huyện",
+        "tinh_cu": "Lâm Đồng",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Đạ Huoai",
+        "loai": "huyện",
+        "tinh_cu": "Lâm Đồng",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Đam Rông",
+        "loai": "huyện",
+        "tinh_cu": "Lâm Đồng",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Đơn Dương",
+        "loai": "huyện",
+        "tinh_cu": "Lâm Đồng",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Đức Trọng",
+        "loai": "huyện",
+        "tinh_cu": "Lâm Đồng",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Lạc Dương",
+        "loai": "huyện",
+        "tinh_cu": "Lâm Đồng",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Lâm Hà",
+        "loai": "huyện",
+        "tinh_cu": "Lâm Đồng",
+        "nay_thuoc_tinh": "Lâm Đồng"
+    },
+    {
+        "ten": "Lạng Sơn",
+        "loai": "thành phố",
+        "tinh_cu": "Lạng Sơn",
+        "nay_thuoc_tinh": "Lạng Sơn"
+    },
+    {
+        "ten": "Bắc Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Lạng Sơn",
+        "nay_thuoc_tinh": "Lạng Sơn"
+    },
+    {
+        "ten": "Bình Gia",
+        "loai": "huyện",
+        "tinh_cu": "Lạng Sơn",
+        "nay_thuoc_tinh": "Lạng Sơn"
+    },
+    {
+        "ten": "Cao Lộc",
+        "loai": "huyện",
+        "tinh_cu": "Lạng Sơn",
+        "nay_thuoc_tinh": "Lạng Sơn"
+    },
+    {
+        "ten": "Chi Lăng",
+        "loai": "huyện",
+        "tinh_cu": "Lạng Sơn",
+        "nay_thuoc_tinh": "Lạng Sơn"
+    },
+    {
+        "ten": "Đình Lập",
+        "loai": "huyện",
+        "tinh_cu": "Lạng Sơn",
+        "nay_thuoc_tinh": "Lạng Sơn"
+    },
+    {
+        "ten": "Hữu Lũng",
+        "loai": "huyện",
+        "tinh_cu": "Lạng Sơn",
+        "nay_thuoc_tinh": "Lạng Sơn"
+    },
+    {
+        "ten": "Lộc Bình",
+        "loai": "huyện",
+        "tinh_cu": "Lạng Sơn",
+        "nay_thuoc_tinh": "Lạng Sơn"
+    },
+    {
+        "ten": "Tràng Định",
+        "loai": "huyện",
+        "tinh_cu": "Lạng Sơn",
+        "nay_thuoc_tinh": "Lạng Sơn"
+    },
+    {
+        "ten": "Văn Lãng",
+        "loai": "huyện",
+        "tinh_cu": "Lạng Sơn",
+        "nay_thuoc_tinh": "Lạng Sơn"
+    },
+    {
+        "ten": "Văn Quan",
+        "loai": "huyện",
+        "tinh_cu": "Lạng Sơn",
+        "nay_thuoc_tinh": "Lạng Sơn"
+    },
+    {
+        "ten": "Lào Cai",
+        "loai": "thành phố",
+        "tinh_cu": "Lào Cai",
+        "nay_thuoc_tinh": "Lào Cai"
+    },
+    {
+        "ten": "Sa Pa",
+        "loai": "thị xã",
+        "tinh_cu": "Lào Cai",
+        "nay_thuoc_tinh": "Lào Cai"
+    },
+    {
+        "ten": "Bắc Hà",
+        "loai": "huyện",
+        "tinh_cu": "Lào Cai",
+        "nay_thuoc_tinh": "Lào Cai"
+    },
+    {
+        "ten": "Bảo Thắng",
+        "loai": "huyện",
+        "tinh_cu": "Lào Cai",
+        "nay_thuoc_tinh": "Lào Cai"
+    },
+    {
+        "ten": "Bảo Yên",
+        "loai": "huyện",
+        "tinh_cu": "Lào Cai",
+        "nay_thuoc_tinh": "Lào Cai"
+    },
+    {
+        "ten": "Bát Xát",
+        "loai": "huyện",
+        "tinh_cu": "Lào Cai",
+        "nay_thuoc_tinh": "Lào Cai"
+    },
+    {
+        "ten": "Mường Khương",
+        "loai": "huyện",
+        "tinh_cu": "Lào Cai",
+        "nay_thuoc_tinh": "Lào Cai"
+    },
+    {
+        "ten": "Si Ma Cai",
+        "loai": "huyện",
+        "tinh_cu": "Lào Cai",
+        "nay_thuoc_tinh": "Lào Cai"
+    },
+    {
+        "ten": "Văn Bàn",
+        "loai": "huyện",
+        "tinh_cu": "Lào Cai",
+        "nay_thuoc_tinh": "Lào Cai"
+    },
+    {
+        "ten": "Tân An",
+        "loai": "thành phố",
+        "tinh_cu": "Long An",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Kiến Tường",
+        "loai": "thị xã",
+        "tinh_cu": "Long An",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Bến Lức",
+        "loai": "huyện",
+        "tinh_cu": "Long An",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Cần Đước",
+        "loai": "huyện",
+        "tinh_cu": "Long An",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Cần Giuộc",
+        "loai": "huyện",
+        "tinh_cu": "Long An",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Châu Thành",
+        "loai": "huyện",
+        "tinh_cu": "Long An",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Đức Hòa",
+        "loai": "huyện",
+        "tinh_cu": "Long An",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Đức Huệ",
+        "loai": "huyện",
+        "tinh_cu": "Long An",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Mộc Hóa",
+        "loai": "huyện",
+        "tinh_cu": "Long An",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Tân Hưng",
+        "loai": "huyện",
+        "tinh_cu": "Long An",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Tân Thạnh",
+        "loai": "huyện",
+        "tinh_cu": "Long An",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Tân Trụ",
+        "loai": "huyện",
+        "tinh_cu": "Long An",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Thạnh Hóa",
+        "loai": "huyện",
+        "tinh_cu": "Long An",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Thủ Thừa",
+        "loai": "huyện",
+        "tinh_cu": "Long An",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Vĩnh Hưng",
+        "loai": "huyện",
+        "tinh_cu": "Long An",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Nam Định",
+        "loai": "thành phố",
+        "tinh_cu": "Nam Định",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Giao Thủy",
+        "loai": "huyện",
+        "tinh_cu": "Nam Định",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Hải Hậu",
+        "loai": "huyện",
+        "tinh_cu": "Nam Định",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Nam Trực",
+        "loai": "huyện",
+        "tinh_cu": "Nam Định",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Nghĩa Hưng",
+        "loai": "huyện",
+        "tinh_cu": "Nam Định",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Trực Ninh",
+        "loai": "huyện",
+        "tinh_cu": "Nam Định",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Vụ Bản",
+        "loai": "huyện",
+        "tinh_cu": "Nam Định",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Xuân Trường",
+        "loai": "huyện",
+        "tinh_cu": "Nam Định",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Ý Yên",
+        "loai": "huyện",
+        "tinh_cu": "Nam Định",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Vinh",
+        "loai": "thành phố",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Hoàng Mai",
+        "loai": "thị xã",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Thái Hòa",
+        "loai": "thị xã",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Anh Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Con Cuông",
+        "loai": "huyện",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Diễn Châu",
+        "loai": "huyện",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Đô Lương",
+        "loai": "huyện",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Hưng Nguyên",
+        "loai": "huyện",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Kỳ Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Nam Đàn",
+        "loai": "huyện",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Nghi Lộc",
+        "loai": "huyện",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Nghĩa Đàn",
+        "loai": "huyện",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Quế Phong",
+        "loai": "huyện",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Quỳ Châu",
+        "loai": "huyện",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Quỳ Hợp",
+        "loai": "huyện",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Quỳnh Lưu",
+        "loai": "huyện",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Tân Kỳ",
+        "loai": "huyện",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Thanh Chương",
+        "loai": "huyện",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Tương Dương",
+        "loai": "huyện",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Yên Thành",
+        "loai": "huyện",
+        "tinh_cu": "Nghệ An",
+        "nay_thuoc_tinh": "Nghệ An"
+    },
+    {
+        "ten": "Hoa Lư",
+        "loai": "thành phố",
+        "tinh_cu": "Ninh Bình",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Tam Điệp",
+        "loai": "thành phố",
+        "tinh_cu": "Ninh Bình",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Gia Viễn",
+        "loai": "huyện",
+        "tinh_cu": "Ninh Bình",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Kim Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Ninh Bình",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Nho Quan",
+        "loai": "huyện",
+        "tinh_cu": "Ninh Bình",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Yên Khánh",
+        "loai": "huyện",
+        "tinh_cu": "Ninh Bình",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Yên Mô",
+        "loai": "huyện",
+        "tinh_cu": "Ninh Bình",
+        "nay_thuoc_tinh": "Ninh Bình"
+    },
+    {
+        "ten": "Phan Rang – Tháp Chàm",
+        "loai": "thành phố",
+        "tinh_cu": "Ninh Thuận",
+        "nay_thuoc_tinh": "Khánh Hòa"
+    },
+    {
+        "ten": "Bác Ái",
+        "loai": "huyện",
+        "tinh_cu": "Ninh Thuận",
+        "nay_thuoc_tinh": "Khánh Hòa"
+    },
+    {
+        "ten": "Ninh Hải",
+        "loai": "huyện",
+        "tinh_cu": "Ninh Thuận",
+        "nay_thuoc_tinh": "Khánh Hòa"
+    },
+    {
+        "ten": "Ninh Phước",
+        "loai": "huyện",
+        "tinh_cu": "Ninh Thuận",
+        "nay_thuoc_tinh": "Khánh Hòa"
+    },
+    {
+        "ten": "Ninh Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Ninh Thuận",
+        "nay_thuoc_tinh": "Khánh Hòa"
+    },
+    {
+        "ten": "Thuận Bắc",
+        "loai": "huyện",
+        "tinh_cu": "Ninh Thuận",
+        "nay_thuoc_tinh": "Khánh Hòa"
+    },
+    {
+        "ten": "Thuận Nam",
+        "loai": "huyện",
+        "tinh_cu": "Ninh Thuận",
+        "nay_thuoc_tinh": "Khánh Hòa"
+    },
+    {
+        "ten": "Việt Trì",
+        "loai": "thành phố",
+        "tinh_cu": "Phú Thọ",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Phú Thọ",
+        "loai": "thị xã",
+        "tinh_cu": "Phú Thọ",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Cẩm Khê",
+        "loai": "huyện",
+        "tinh_cu": "Phú Thọ",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Đoan Hùng",
+        "loai": "huyện",
+        "tinh_cu": "Phú Thọ",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Hạ Hòa",
+        "loai": "huyện",
+        "tinh_cu": "Phú Thọ",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Lâm Thao",
+        "loai": "huyện",
+        "tinh_cu": "Phú Thọ",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Phù Ninh",
+        "loai": "huyện",
+        "tinh_cu": "Phú Thọ",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Tam Nông",
+        "loai": "huyện",
+        "tinh_cu": "Phú Thọ",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Tân Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Phú Thọ",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Thanh Ba",
+        "loai": "huyện",
+        "tinh_cu": "Phú Thọ",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Thanh Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Phú Thọ",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Thanh Thủy",
+        "loai": "huyện",
+        "tinh_cu": "Phú Thọ",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Yên Lập",
+        "loai": "huyện",
+        "tinh_cu": "Phú Thọ",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Tuy Hòa",
+        "loai": "thành phố",
+        "tinh_cu": "Phú Yên",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Đông Hòa",
+        "loai": "thị xã",
+        "tinh_cu": "Phú Yên",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Sông Cầu",
+        "loai": "thị xã",
+        "tinh_cu": "Phú Yên",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Đồng Xuân",
+        "loai": "huyện",
+        "tinh_cu": "Phú Yên",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Phú Hòa",
+        "loai": "huyện",
+        "tinh_cu": "Phú Yên",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Sơn Hòa",
+        "loai": "huyện",
+        "tinh_cu": "Phú Yên",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Sông Hinh",
+        "loai": "huyện",
+        "tinh_cu": "Phú Yên",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Tây Hòa",
+        "loai": "huyện",
+        "tinh_cu": "Phú Yên",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Tuy An",
+        "loai": "huyện",
+        "tinh_cu": "Phú Yên",
+        "nay_thuoc_tinh": "Đắk Lắk"
+    },
+    {
+        "ten": "Đồng Hới",
+        "loai": "thành phố",
+        "tinh_cu": "Quảng Bình",
+        "nay_thuoc_tinh": "Quảng Trị"
+    },
+    {
+        "ten": "Ba Đồn",
+        "loai": "thị xã",
+        "tinh_cu": "Quảng Bình",
+        "nay_thuoc_tinh": "Quảng Trị"
+    },
+    {
+        "ten": "Bố Trạch",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Bình",
+        "nay_thuoc_tinh": "Quảng Trị"
+    },
+    {
+        "ten": "Lệ Thủy",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Bình",
+        "nay_thuoc_tinh": "Quảng Trị"
+    },
+    {
+        "ten": "Minh Hóa",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Bình",
+        "nay_thuoc_tinh": "Quảng Trị"
+    },
+    {
+        "ten": "Quảng Ninh",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Bình",
+        "nay_thuoc_tinh": "Quảng Trị"
+    },
+    {
+        "ten": "Quảng Trạch",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Bình",
+        "nay_thuoc_tinh": "Quảng Trị"
+    },
+    {
+        "ten": "Tuyên Hóa",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Bình",
+        "nay_thuoc_tinh": "Quảng Trị"
+    },
+    {
+        "ten": "Hội An",
+        "loai": "thành phố",
+        "tinh_cu": "Quảng Nam",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Tam Kỳ",
+        "loai": "thành phố",
+        "tinh_cu": "Quảng Nam",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Điện Bàn",
+        "loai": "thị xã",
+        "tinh_cu": "Quảng Nam",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Bắc Trà My",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Nam",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Duy Xuyên",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Nam",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Đại Lộc",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Nam",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Đông Giang",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Nam",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Hiệp Đức",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Nam",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Nam Giang",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Nam",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Nam Trà My",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Nam",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Núi Thành",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Nam",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Phú Ninh",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Nam",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Phước Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Nam",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Quế Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Nam",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Tây Giang",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Nam",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Thăng Bình",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Nam",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Tiên Phước",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Nam",
+        "nay_thuoc_tinh": "Đà Nẵng"
+    },
+    {
+        "ten": "Quảng Ngãi",
+        "loai": "thành phố",
+        "tinh_cu": "Quảng Ngãi",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Đức Phổ",
+        "loai": "thị xã",
+        "tinh_cu": "Quảng Ngãi",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Ba Tơ",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Ngãi",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Bình Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Ngãi",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Lý Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Ngãi",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Minh Long",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Ngãi",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Mộ Đức",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Ngãi",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Nghĩa Hành",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Ngãi",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Sơn Hà",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Ngãi",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Sơn Tây",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Ngãi",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Sơn Tịnh",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Ngãi",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Trà Bồng",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Ngãi",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Tư Nghĩa",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Ngãi",
+        "nay_thuoc_tinh": "Quảng Ngãi"
+    },
+    {
+        "ten": "Cẩm Phả",
+        "loai": "thành phố",
+        "tinh_cu": "Quảng Ninh",
+        "nay_thuoc_tinh": "Quảng Ninh"
+    },
+    {
+        "ten": "Đông Triều",
+        "loai": "thành phố",
+        "tinh_cu": "Quảng Ninh",
+        "nay_thuoc_tinh": "Quảng Ninh"
+    },
+    {
+        "ten": "Hạ Long",
+        "loai": "thành phố",
+        "tinh_cu": "Quảng Ninh",
+        "nay_thuoc_tinh": "Quảng Ninh"
+    },
+    {
+        "ten": "Móng Cái",
+        "loai": "thành phố",
+        "tinh_cu": "Quảng Ninh",
+        "nay_thuoc_tinh": "Quảng Ninh"
+    },
+    {
+        "ten": "Uông Bí",
+        "loai": "thành phố",
+        "tinh_cu": "Quảng Ninh",
+        "nay_thuoc_tinh": "Quảng Ninh"
+    },
+    {
+        "ten": "Quảng Yên",
+        "loai": "thị xã",
+        "tinh_cu": "Quảng Ninh",
+        "nay_thuoc_tinh": "Quảng Ninh"
+    },
+    {
+        "ten": "Ba Chẽ",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Ninh",
+        "nay_thuoc_tinh": "Quảng Ninh"
+    },
+    {
+        "ten": "Bình Liêu",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Ninh",
+        "nay_thuoc_tinh": "Quảng Ninh"
+    },
+    {
+        "ten": "Cô Tô",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Ninh",
+        "nay_thuoc_tinh": "Quảng Ninh"
+    },
+    {
+        "ten": "Đầm Hà",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Ninh",
+        "nay_thuoc_tinh": "Quảng Ninh"
+    },
+    {
+        "ten": "Hải Hà",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Ninh",
+        "nay_thuoc_tinh": "Quảng Ninh"
+    },
+    {
+        "ten": "Tiên Yên",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Ninh",
+        "nay_thuoc_tinh": "Quảng Ninh"
+    },
+    {
+        "ten": "Vân Đồn",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Ninh",
+        "nay_thuoc_tinh": "Quảng Ninh"
+    },
+    {
+        "ten": "Đông Hà",
+        "loai": "thành phố",
+        "tinh_cu": "Quảng Trị",
+        "nay_thuoc_tinh": "Quảng Trị"
+    },
+    {
+        "ten": "Quảng Trị",
+        "loai": "thị xã",
+        "tinh_cu": "Quảng Trị",
+        "nay_thuoc_tinh": "Quảng Trị"
+    },
+    {
+        "ten": "Cam Lộ",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Trị",
+        "nay_thuoc_tinh": "Quảng Trị"
+    },
+    {
+        "ten": "Cồn Cỏ",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Trị",
+        "nay_thuoc_tinh": "Quảng Trị"
+    },
+    {
+        "ten": "Đakrông",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Trị",
+        "nay_thuoc_tinh": "Quảng Trị"
+    },
+    {
+        "ten": "Gio Linh",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Trị",
+        "nay_thuoc_tinh": "Quảng Trị"
+    },
+    {
+        "ten": "Hải Lăng",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Trị",
+        "nay_thuoc_tinh": "Quảng Trị"
+    },
+    {
+        "ten": "Hướng Hóa",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Trị",
+        "nay_thuoc_tinh": "Quảng Trị"
+    },
+    {
+        "ten": "Triệu Phong",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Trị",
+        "nay_thuoc_tinh": "Quảng Trị"
+    },
+    {
+        "ten": "Vĩnh Linh",
+        "loai": "huyện",
+        "tinh_cu": "Quảng Trị",
+        "nay_thuoc_tinh": "Quảng Trị"
+    },
+    {
+        "ten": "Sóc Trăng",
+        "loai": "thành phố",
+        "tinh_cu": "Sóc Trăng",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Ngã Năm",
+        "loai": "thị xã",
+        "tinh_cu": "Sóc Trăng",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Vĩnh Châu",
+        "loai": "thị xã",
+        "tinh_cu": "Sóc Trăng",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Châu Thành",
+        "loai": "huyện",
+        "tinh_cu": "Sóc Trăng",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Cù Lao Dung",
+        "loai": "huyện",
+        "tinh_cu": "Sóc Trăng",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Kế Sách",
+        "loai": "huyện",
+        "tinh_cu": "Sóc Trăng",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Long Phú",
+        "loai": "huyện",
+        "tinh_cu": "Sóc Trăng",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Mỹ Tú",
+        "loai": "huyện",
+        "tinh_cu": "Sóc Trăng",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Mỹ Xuyên",
+        "loai": "huyện",
+        "tinh_cu": "Sóc Trăng",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Thạnh Trị",
+        "loai": "huyện",
+        "tinh_cu": "Sóc Trăng",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Trần Đề",
+        "loai": "huyện",
+        "tinh_cu": "Sóc Trăng",
+        "nay_thuoc_tinh": "Cần Thơ"
+    },
+    {
+        "ten": "Sơn La",
+        "loai": "thành phố",
+        "tinh_cu": "Sơn La",
+        "nay_thuoc_tinh": "Sơn La"
+    },
+    {
+        "ten": "Mộc Châu",
+        "loai": "thị xã",
+        "tinh_cu": "Sơn La",
+        "nay_thuoc_tinh": "Sơn La"
+    },
+    {
+        "ten": "Bắc Yên",
+        "loai": "huyện",
+        "tinh_cu": "Sơn La",
+        "nay_thuoc_tinh": "Sơn La"
+    },
+    {
+        "ten": "Mai Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Sơn La",
+        "nay_thuoc_tinh": "Sơn La"
+    },
+    {
+        "ten": "Mường La",
+        "loai": "huyện",
+        "tinh_cu": "Sơn La",
+        "nay_thuoc_tinh": "Sơn La"
+    },
+    {
+        "ten": "Phù Yên",
+        "loai": "huyện",
+        "tinh_cu": "Sơn La",
+        "nay_thuoc_tinh": "Sơn La"
+    },
+    {
+        "ten": "Quỳnh Nhai",
+        "loai": "huyện",
+        "tinh_cu": "Sơn La",
+        "nay_thuoc_tinh": "Sơn La"
+    },
+    {
+        "ten": "Sông Mã",
+        "loai": "huyện",
+        "tinh_cu": "Sơn La",
+        "nay_thuoc_tinh": "Sơn La"
+    },
+    {
+        "ten": "Sốp Cộp",
+        "loai": "huyện",
+        "tinh_cu": "Sơn La",
+        "nay_thuoc_tinh": "Sơn La"
+    },
+    {
+        "ten": "Thuận Châu",
+        "loai": "huyện",
+        "tinh_cu": "Sơn La",
+        "nay_thuoc_tinh": "Sơn La"
+    },
+    {
+        "ten": "Vân Hồ",
+        "loai": "huyện",
+        "tinh_cu": "Sơn La",
+        "nay_thuoc_tinh": "Sơn La"
+    },
+    {
+        "ten": "Yên Châu",
+        "loai": "huyện",
+        "tinh_cu": "Sơn La",
+        "nay_thuoc_tinh": "Sơn La"
+    },
+    {
+        "ten": "Tây Ninh",
+        "loai": "thành phố",
+        "tinh_cu": "Tây Ninh",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Hòa Thành",
+        "loai": "thị xã",
+        "tinh_cu": "Tây Ninh",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Trảng Bàng",
+        "loai": "thị xã",
+        "tinh_cu": "Tây Ninh",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Bến Cầu",
+        "loai": "huyện",
+        "tinh_cu": "Tây Ninh",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Châu Thành",
+        "loai": "huyện",
+        "tinh_cu": "Tây Ninh",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Dương Minh Châu",
+        "loai": "huyện",
+        "tinh_cu": "Tây Ninh",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Gò Dầu",
+        "loai": "huyện",
+        "tinh_cu": "Tây Ninh",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Tân Biên",
+        "loai": "huyện",
+        "tinh_cu": "Tây Ninh",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Tân Châu",
+        "loai": "huyện",
+        "tinh_cu": "Tây Ninh",
+        "nay_thuoc_tinh": "Tây Ninh"
+    },
+    {
+        "ten": "Thái Bình",
+        "loai": "thành phố",
+        "tinh_cu": "Thái Bình",
+        "nay_thuoc_tinh": "Hưng Yên"
+    },
+    {
+        "ten": "Đông Hưng",
+        "loai": "huyện",
+        "tinh_cu": "Thái Bình",
+        "nay_thuoc_tinh": "Hưng Yên"
+    },
+    {
+        "ten": "Hưng Hà",
+        "loai": "huyện",
+        "tinh_cu": "Thái Bình",
+        "nay_thuoc_tinh": "Hưng Yên"
+    },
+    {
+        "ten": "Kiến Xương",
+        "loai": "huyện",
+        "tinh_cu": "Thái Bình",
+        "nay_thuoc_tinh": "Hưng Yên"
+    },
+    {
+        "ten": "Quỳnh Phụ",
+        "loai": "huyện",
+        "tinh_cu": "Thái Bình",
+        "nay_thuoc_tinh": "Hưng Yên"
+    },
+    {
+        "ten": "Thái Thụy",
+        "loai": "huyện",
+        "tinh_cu": "Thái Bình",
+        "nay_thuoc_tinh": "Hưng Yên"
+    },
+    {
+        "ten": "Tiền Hải",
+        "loai": "huyện",
+        "tinh_cu": "Thái Bình",
+        "nay_thuoc_tinh": "Hưng Yên"
+    },
+    {
+        "ten": "Vũ Thư",
+        "loai": "huyện",
+        "tinh_cu": "Thái Bình",
+        "nay_thuoc_tinh": "Hưng Yên"
+    },
+    {
+        "ten": "Phổ Yên",
+        "loai": "thành phố",
+        "tinh_cu": "Thái Nguyên",
+        "nay_thuoc_tinh": "Thái Nguyên"
+    },
+    {
+        "ten": "Sông Công",
+        "loai": "thành phố",
+        "tinh_cu": "Thái Nguyên",
+        "nay_thuoc_tinh": "Thái Nguyên"
+    },
+    {
+        "ten": "Thái Nguyên",
+        "loai": "thành phố",
+        "tinh_cu": "Thái Nguyên",
+        "nay_thuoc_tinh": "Thái Nguyên"
+    },
+    {
+        "ten": "Đại Từ",
+        "loai": "huyện",
+        "tinh_cu": "Thái Nguyên",
+        "nay_thuoc_tinh": "Thái Nguyên"
+    },
+    {
+        "ten": "Định Hóa",
+        "loai": "huyện",
+        "tinh_cu": "Thái Nguyên",
+        "nay_thuoc_tinh": "Thái Nguyên"
+    },
+    {
+        "ten": "Đồng Hỷ",
+        "loai": "huyện",
+        "tinh_cu": "Thái Nguyên",
+        "nay_thuoc_tinh": "Thái Nguyên"
+    },
+    {
+        "ten": "Phú Bình",
+        "loai": "huyện",
+        "tinh_cu": "Thái Nguyên",
+        "nay_thuoc_tinh": "Thái Nguyên"
+    },
+    {
+        "ten": "Phú Lương",
+        "loai": "huyện",
+        "tinh_cu": "Thái Nguyên",
+        "nay_thuoc_tinh": "Thái Nguyên"
+    },
+    {
+        "ten": "Võ Nhai",
+        "loai": "huyện",
+        "tinh_cu": "Thái Nguyên",
+        "nay_thuoc_tinh": "Thái Nguyên"
+    },
+    {
+        "ten": "Sầm Sơn",
+        "loai": "thành phố",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Thanh Hóa",
+        "loai": "thành phố",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Bỉm Sơn",
+        "loai": "thị xã",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Nghi Sơn",
+        "loai": "thị xã",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Bá Thước",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Cẩm Thủy",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Hà Trung",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Hậu Lộc",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Hoằng Hóa",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Lang Chánh",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Mường Lát",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Nga Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Ngọc Lặc",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Như Thanh",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Như Xuân",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Nông Cống",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Quan Hóa",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Quan Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Quảng Xương",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Thạch Thành",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Thiệu Hóa",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Thọ Xuân",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Thường Xuân",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Triệu Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Vĩnh Lộc",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Yên Định",
+        "loai": "huyện",
+        "tinh_cu": "Thanh Hóa",
+        "nay_thuoc_tinh": "Thanh Hóa"
+    },
+    {
+        "ten": "Phú Xuân",
+        "loai": "quận",
+        "tinh_cu": "Thừa Thiên Huế",
+        "nay_thuoc_tinh": "Huế"
+    },
+    {
+        "ten": "Thuận Hóa",
+        "loai": "quận",
+        "tinh_cu": "Thừa Thiên Huế",
+        "nay_thuoc_tinh": "Huế"
+    },
+    {
+        "ten": "Hương Thủy",
+        "loai": "thị xã",
+        "tinh_cu": "Thừa Thiên Huế",
+        "nay_thuoc_tinh": "Huế"
+    },
+    {
+        "ten": "Hương Trà",
+        "loai": "thị xã",
+        "tinh_cu": "Thừa Thiên Huế",
+        "nay_thuoc_tinh": "Huế"
+    },
+    {
+        "ten": "Phong Điền",
+        "loai": "thị xã",
+        "tinh_cu": "Thừa Thiên Huế",
+        "nay_thuoc_tinh": "Huế"
+    },
+    {
+        "ten": "A Lưới",
+        "loai": "huyện",
+        "tinh_cu": "Thừa Thiên Huế",
+        "nay_thuoc_tinh": "Huế"
+    },
+    {
+        "ten": "Phú Lộc",
+        "loai": "huyện",
+        "tinh_cu": "Thừa Thiên Huế",
+        "nay_thuoc_tinh": "Huế"
+    },
+    {
+        "ten": "Phú Vang",
+        "loai": "huyện",
+        "tinh_cu": "Thừa Thiên Huế",
+        "nay_thuoc_tinh": "Huế"
+    },
+    {
+        "ten": "Quảng Điền",
+        "loai": "huyện",
+        "tinh_cu": "Thừa Thiên Huế",
+        "nay_thuoc_tinh": "Huế"
+    },
+    {
+        "ten": "Gò Công",
+        "loai": "thành phố",
+        "tinh_cu": "Tiền Giang",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Mỹ Tho",
+        "loai": "thành phố",
+        "tinh_cu": "Tiền Giang",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Cai Lậy",
+        "loai": "thị xã",
+        "tinh_cu": "Tiền Giang",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Cái Bè",
+        "loai": "huyện",
+        "tinh_cu": "Tiền Giang",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Cai Lậy",
+        "loai": "huyện",
+        "tinh_cu": "Tiền Giang",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Châu Thành",
+        "loai": "huyện",
+        "tinh_cu": "Tiền Giang",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Chợ Gạo",
+        "loai": "huyện",
+        "tinh_cu": "Tiền Giang",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Gò Công Đông",
+        "loai": "huyện",
+        "tinh_cu": "Tiền Giang",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Gò Công Tây",
+        "loai": "huyện",
+        "tinh_cu": "Tiền Giang",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Tân Phú Đông",
+        "loai": "huyện",
+        "tinh_cu": "Tiền Giang",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Tân Phước",
+        "loai": "huyện",
+        "tinh_cu": "Tiền Giang",
+        "nay_thuoc_tinh": "Đồng Tháp"
+    },
+    {
+        "ten": "Trà Vinh",
+        "loai": "thành phố",
+        "tinh_cu": "Trà Vinh",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Duyên Hải",
+        "loai": "thị xã",
+        "tinh_cu": "Trà Vinh",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Càng Long",
+        "loai": "huyện",
+        "tinh_cu": "Trà Vinh",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Cầu Kè",
+        "loai": "huyện",
+        "tinh_cu": "Trà Vinh",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Cầu Ngang",
+        "loai": "huyện",
+        "tinh_cu": "Trà Vinh",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Châu Thành",
+        "loai": "huyện",
+        "tinh_cu": "Trà Vinh",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Duyên Hải",
+        "loai": "huyện",
+        "tinh_cu": "Trà Vinh",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Tiểu Cần",
+        "loai": "huyện",
+        "tinh_cu": "Trà Vinh",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Trà Cú",
+        "loai": "huyện",
+        "tinh_cu": "Trà Vinh",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Tuyên Quang",
+        "loai": "thành phố",
+        "tinh_cu": "Tuyên Quang",
+        "nay_thuoc_tinh": "Tuyên Quang"
+    },
+    {
+        "ten": "Chiêm Hóa",
+        "loai": "huyện",
+        "tinh_cu": "Tuyên Quang",
+        "nay_thuoc_tinh": "Tuyên Quang"
+    },
+    {
+        "ten": "Hàm Yên",
+        "loai": "huyện",
+        "tinh_cu": "Tuyên Quang",
+        "nay_thuoc_tinh": "Tuyên Quang"
+    },
+    {
+        "ten": "Lâm Bình",
+        "loai": "huyện",
+        "tinh_cu": "Tuyên Quang",
+        "nay_thuoc_tinh": "Tuyên Quang"
+    },
+    {
+        "ten": "Na Hang",
+        "loai": "huyện",
+        "tinh_cu": "Tuyên Quang",
+        "nay_thuoc_tinh": "Tuyên Quang"
+    },
+    {
+        "ten": "Sơn Dương",
+        "loai": "huyện",
+        "tinh_cu": "Tuyên Quang",
+        "nay_thuoc_tinh": "Tuyên Quang"
+    },
+    {
+        "ten": "Yên Sơn",
+        "loai": "huyện",
+        "tinh_cu": "Tuyên Quang",
+        "nay_thuoc_tinh": "Tuyên Quang"
+    },
+    {
+        "ten": "Vĩnh Long",
+        "loai": "thành phố",
+        "tinh_cu": "Vĩnh Long",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Bình Minh",
+        "loai": "thị xã",
+        "tinh_cu": "Vĩnh Long",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Bình Tân",
+        "loai": "huyện",
+        "tinh_cu": "Vĩnh Long",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Long Hồ",
+        "loai": "huyện",
+        "tinh_cu": "Vĩnh Long",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Mang Thít",
+        "loai": "huyện",
+        "tinh_cu": "Vĩnh Long",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Tam Bình",
+        "loai": "huyện",
+        "tinh_cu": "Vĩnh Long",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Trà Ôn",
+        "loai": "huyện",
+        "tinh_cu": "Vĩnh Long",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Vũng Liêm",
+        "loai": "huyện",
+        "tinh_cu": "Vĩnh Long",
+        "nay_thuoc_tinh": "Vĩnh Long"
+    },
+    {
+        "ten": "Phúc Yên",
+        "loai": "thành phố",
+        "tinh_cu": "Vĩnh Phúc",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Vĩnh Yên",
+        "loai": "thành phố",
+        "tinh_cu": "Vĩnh Phúc",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Bình Xuyên",
+        "loai": "huyện",
+        "tinh_cu": "Vĩnh Phúc",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Lập Thạch",
+        "loai": "huyện",
+        "tinh_cu": "Vĩnh Phúc",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Sông Lô",
+        "loai": "huyện",
+        "tinh_cu": "Vĩnh Phúc",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Tam Dương",
+        "loai": "huyện",
+        "tinh_cu": "Vĩnh Phúc",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Tam Đảo",
+        "loai": "huyện",
+        "tinh_cu": "Vĩnh Phúc",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Vĩnh Tường",
+        "loai": "huyện",
+        "tinh_cu": "Vĩnh Phúc",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Yên Lạc",
+        "loai": "huyện",
+        "tinh_cu": "Vĩnh Phúc",
+        "nay_thuoc_tinh": "Phú Thọ"
+    },
+    {
+        "ten": "Yên Bái",
+        "loai": "thành phố",
+        "tinh_cu": "Yên Bái",
+        "nay_thuoc_tinh": "Lào Cai"
+    },
+    {
+        "ten": "Nghĩa Lộ",
+        "loai": "thị xã",
+        "tinh_cu": "Yên Bái",
+        "nay_thuoc_tinh": "Lào Cai"
+    },
+    {
+        "ten": "Lục Yên",
+        "loai": "huyện",
+        "tinh_cu": "Yên Bái",
+        "nay_thuoc_tinh": "Lào Cai"
+    },
+    {
+        "ten": "Mù Cang Chải",
+        "loai": "huyện",
+        "tinh_cu": "Yên Bái",
+        "nay_thuoc_tinh": "Lào Cai"
+    },
+    {
+        "ten": "Trạm Tấu",
+        "loai": "huyện",
+        "tinh_cu": "Yên Bái",
+        "nay_thuoc_tinh": "Lào Cai"
+    },
+    {
+        "ten": "Trấn Yên",
+        "loai": "huyện",
+        "tinh_cu": "Yên Bái",
+        "nay_thuoc_tinh": "Lào Cai"
+    },
+    {
+        "ten": "Văn Chấn",
+        "loai": "huyện",
+        "tinh_cu": "Yên Bái",
+        "nay_thuoc_tinh": "Lào Cai"
+    },
+    {
+        "ten": "Văn Yên",
+        "loai": "huyện",
+        "tinh_cu": "Yên Bái",
+        "nay_thuoc_tinh": "Lào Cai"
+    },
+    {
+        "ten": "Yên Bình",
+        "loai": "huyện",
+        "tinh_cu": "Yên Bái",
+        "nay_thuoc_tinh": "Lào Cai"
+    }
+]

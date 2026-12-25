@@ -1,0 +1,35 @@
+ma,ten,loai_hien_nay,loai_01_07_2025,gop_tu,dien_tich_km2,dan_so_tb_2024,so_xa,so_phuong,so_dac_khu,bien_so
+ha-noi,"Hà Nội","thành phố trực thuộc trung ương","thành phố trực thuộc trung ương","Hà Nội",3359.84,8717600,75,51,0,"29 | 30 | 31 | 32 | 33 | 40"
+hue,Huế,"thành phố trực thuộc trung ương","thành phố trực thuộc trung ương","Thừa Thiên Huế",4947.11,1178600,19,21,0,75
+lai-chau,"Lai Châu",tỉnh,tỉnh,"Lai Châu",9068.73,495500,36,2,0,25
+dien-bien,"Điện Biên",tỉnh,tỉnh,"Điện Biên",9539.93,656700,42,3,0,27
+son-la,"Sơn La",tỉnh,tỉnh,"Sơn La",14108.89,1330600,67,8,0,26
+lang-son,"Lạng Sơn",tỉnh,tỉnh,"Lạng Sơn",8310.18,814000,61,4,0,12
+quang-ninh,"Quảng Ninh","thành phố trực thuộc trung ương",tỉnh,"Quảng Ninh",6207.95,1396500,22,30,2,14
+thanh-hoa,"Thanh Hóa",tỉnh,tỉnh,"Thanh Hóa",11114.71,3764200,147,19,0,36
+nghe-an,"Nghệ An",tỉnh,tỉnh,"Nghệ An",16486.5,3472300,119,11,0,37
+ha-tinh,"Hà Tĩnh",tỉnh,tỉnh,"Hà Tĩnh",5994.45,1329800,60,9,0,38
+cao-bang,"Cao Bằng",tỉnh,tỉnh,"Cao Bằng",6700.39,558500,53,3,0,11
+tuyen-quang,"Tuyên Quang",tỉnh,tỉnh,"Tuyên Quang | Hà Giang",13795.5,1731700,117,7,0,"22 | 23"
+lao-cai,"Lào Cai",tỉnh,tỉnh,"Lào Cai | Yên Bái",13256.92,1656600,89,10,0,"21 | 24"
+thai-nguyen,"Thái Nguyên",tỉnh,tỉnh,"Thái Nguyên | Bắc Kạn",8375.21,1694500,77,15,0,"20 | 97"
+phu-tho,"Phú Thọ",tỉnh,tỉnh,"Phú Thọ | Vĩnh Phúc | Hòa Bình",9361.38,3663700,133,15,0,"19 | 28 | 88"
+bac-ninh,"Bắc Ninh","thành phố trực thuộc trung ương",tỉnh,"Bắc Ninh | Bắc Giang",4718.6,3509200,66,33,0,"98 | 99"
+hung-yen,"Hưng Yên",tỉnh,tỉnh,"Hưng Yên | Thái Bình",2514.81,3208500,93,11,0,"17 | 89"
+hai-phong,"Hải Phòng","thành phố trực thuộc trung ương","thành phố trực thuộc trung ương","Hải Phòng | Hải Dương",3194.72,4102700,67,45,2,"15 | 16 | 34"
+ninh-binh,"Ninh Bình",tỉnh,tỉnh,"Ninh Bình | Nam Định | Hà Nam",3942.62,3818700,97,32,0,"18 | 35 | 90"
+quang-tri,"Quảng Trị",tỉnh,tỉnh,"Quảng Trị | Quảng Bình",12700,1584000,69,8,1,"73 | 74"
+da-nang,"Đà Nẵng","thành phố trực thuộc trung ương","thành phố trực thuộc trung ương","Đà Nẵng | Quảng Nam",11859.59,2819900,70,23,1,"43 | 92"
+quang-ngai,"Quảng Ngãi",tỉnh,tỉnh,"Quảng Ngãi | Kon Tum",14832.55,1861700,86,9,1,"76 | 82"
+gia-lai,"Gia Lai",tỉnh,tỉnh,"Gia Lai | Bình Định",21576.53,3153400,110,25,0,"77 | 81"
+khanh-hoa,"Khánh Hòa",tỉnh,tỉnh,"Khánh Hòa | Ninh Thuận",8555.86,1882000,48,16,1,"79 | 85"
+lam-dong,"Lâm Đồng",tỉnh,tỉnh,"Lâm Đồng | Đắk Nông | Bình Thuận",24233.07,3324400,103,20,1,"48 | 49 | 86"
+dak-lak,"Đắk Lắk",tỉnh,tỉnh,"Đắk Lắk | Phú Yên",18096.4,2831400,88,14,0,"47 | 78"
+ho-chi-minh,"TP. Hồ Chí Minh","thành phố trực thuộc trung ương","thành phố trực thuộc trung ương","TP. Hồ Chí Minh | Bình Dương | Bà Rịa – Vũng Tàu",6772.59,13608800,54,113,1,"41 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 61 | 72"
+dong-nai,"Đồng Nai","thành phố trực thuộc trung ương",tỉnh,"Đồng Nai | Bình Phước",12737.18,4427700,72,23,0,"39 | 60 | 93"
+tay-ninh,"Tây Ninh",tỉnh,tỉnh,"Tây Ninh | Long An",8536.44,2959000,82,14,0,"62 | 70"
+can-tho,"Cần Thơ","thành phố trực thuộc trung ương","thành phố trực thuộc trung ương","Cần Thơ | Sóc Trăng | Hậu Giang",6360.83,3207000,72,31,0,"65 | 83 | 95"
+vinh-long,"Vĩnh Long",tỉnh,tỉnh,"Vĩnh Long | Bến Tre | Trà Vinh",6296.2,3367500,105,19,0,"64 | 71 | 84"
+dong-thap,"Đồng Tháp",tỉnh,tỉnh,"Đồng Tháp | Tiền Giang",5938.64,3397200,82,20,0,"63 | 66"
+ca-mau,"Cà Mau",tỉnh,tỉnh,"Cà Mau | Bạc Liêu",7942.39,2140700,55,9,0,"69 | 94"
+an-giang,"An Giang",tỉnh,tỉnh,"An Giang | Kiên Giang",9888.91,3679300,85,14,3,"67 | 68"

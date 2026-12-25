@@ -1,0 +1,838 @@
+[
+    {
+        "ma": "an-giang",
+        "ten": "An Giang",
+        "tinh_ly": "Long Xuyên",
+        "nay_thuoc": "An Giang",
+        "dien_tich_km2": 3536.8,
+        "dan_so_tb_2024": 1912600,
+        "bien_so": [
+            "67"
+        ],
+        "ma_vung_dien_thoai": "0296",
+        "so_don_vi_cap_huyen": 11
+    },
+    {
+        "ma": "ba-ria-vung-tau",
+        "ten": "Bà Rịa – Vũng Tàu",
+        "tinh_ly": "Bà Rịa",
+        "nay_thuoc": "TP. Hồ Chí Minh",
+        "dien_tich_km2": 1982.6,
+        "dan_so_tb_2024": 1194600,
+        "bien_so": [
+            "72"
+        ],
+        "ma_vung_dien_thoai": "0254",
+        "so_don_vi_cap_huyen": 7
+    },
+    {
+        "ma": "bac-giang",
+        "ten": "Bắc Giang",
+        "tinh_ly": "Bắc Giang",
+        "nay_thuoc": "Bắc Ninh",
+        "dien_tich_km2": 3895.9,
+        "dan_so_tb_2024": 1962600,
+        "bien_so": [
+            "98"
+        ],
+        "ma_vung_dien_thoai": "0204",
+        "so_don_vi_cap_huyen": 10
+    },
+    {
+        "ma": "bac-kan",
+        "ten": "Bắc Kạn",
+        "tinh_ly": "Bắc Kạn",
+        "nay_thuoc": "Thái Nguyên",
+        "dien_tich_km2": 4853.3,
+        "dan_so_tb_2024": 329300,
+        "bien_so": [
+            "97"
+        ],
+        "ma_vung_dien_thoai": "0209",
+        "so_don_vi_cap_huyen": 8
+    },
+    {
+        "ma": "bac-lieu",
+        "ten": "Bạc Liêu",
+        "tinh_ly": "Bạc Liêu",
+        "nay_thuoc": "Cà Mau",
+        "dien_tich_km2": 2667.9,
+        "dan_so_tb_2024": 928700,
+        "bien_so": [
+            "94"
+        ],
+        "ma_vung_dien_thoai": "0291",
+        "so_don_vi_cap_huyen": 7
+    },
+    {
+        "ma": "bac-ninh",
+        "ten": "Bắc Ninh",
+        "tinh_ly": "Bắc Ninh",
+        "nay_thuoc": "Bắc Ninh",
+        "dien_tich_km2": 822.7,
+        "dan_so_tb_2024": 1546600,
+        "bien_so": [
+            "99"
+        ],
+        "ma_vung_dien_thoai": "0222",
+        "so_don_vi_cap_huyen": 8
+    },
+    {
+        "ma": "ben-tre",
+        "ten": "Bến Tre",
+        "tinh_ly": "Bến Tre",
+        "nay_thuoc": "Vĩnh Long",
+        "dien_tich_km2": 2379.7,
+        "dan_so_tb_2024": 1306300,
+        "bien_so": [
+            "71"
+        ],
+        "ma_vung_dien_thoai": "0275",
+        "so_don_vi_cap_huyen": 9
+    },
+    {
+        "ma": "binh-dinh",
+        "ten": "Bình Định",
+        "tinh_ly": "Quy Nhơn",
+        "nay_thuoc": "Gia Lai",
+        "dien_tich_km2": 6066.4,
+        "dan_so_tb_2024": 1518500,
+        "bien_so": [
+            "77"
+        ],
+        "ma_vung_dien_thoai": "0256",
+        "so_don_vi_cap_huyen": 11
+    },
+    {
+        "ma": "binh-duong",
+        "ten": "Bình Dương",
+        "tinh_ly": "Thủ Dầu Một",
+        "nay_thuoc": "TP. Hồ Chí Minh",
+        "dien_tich_km2": 2694.6,
+        "dan_so_tb_2024": 2870600,
+        "bien_so": [
+            "61"
+        ],
+        "ma_vung_dien_thoai": "0274",
+        "so_don_vi_cap_huyen": 9
+    },
+    {
+        "ma": "binh-phuoc",
+        "ten": "Bình Phước",
+        "tinh_ly": "Đồng Xoài",
+        "nay_thuoc": "Đồng Nai",
+        "dien_tich_km2": 6873.6,
+        "dan_so_tb_2024": 1062300,
+        "bien_so": [
+            "93"
+        ],
+        "ma_vung_dien_thoai": "0271",
+        "so_don_vi_cap_huyen": 11
+    },
+    {
+        "ma": "binh-thuan",
+        "ten": "Bình Thuận",
+        "tinh_ly": "Phan Thiết",
+        "nay_thuoc": "Lâm Đồng",
+        "dien_tich_km2": 7942.6,
+        "dan_so_tb_2024": 1266200,
+        "bien_so": [
+            "86"
+        ],
+        "ma_vung_dien_thoai": "0252",
+        "so_don_vi_cap_huyen": 10
+    },
+    {
+        "ma": "ca-mau",
+        "ten": "Cà Mau",
+        "tinh_ly": "Cà Mau",
+        "nay_thuoc": "Cà Mau",
+        "dien_tich_km2": 5274.5,
+        "dan_so_tb_2024": 1212000,
+        "bien_so": [
+            "69"
+        ],
+        "ma_vung_dien_thoai": "0290",
+        "so_don_vi_cap_huyen": 9
+    },
+    {
+        "ma": "can-tho",
+        "ten": "Cần Thơ",
+        "tinh_ly": "Ninh Kiều",
+        "nay_thuoc": "Cần Thơ",
+        "dien_tich_km2": 1440.4,
+        "dan_so_tb_2024": 1271700,
+        "bien_so": [
+            "65"
+        ],
+        "ma_vung_dien_thoai": "0292",
+        "so_don_vi_cap_huyen": 9
+    },
+    {
+        "ma": "cao-bang",
+        "ten": "Cao Bằng",
+        "tinh_ly": "Cao Bằng",
+        "nay_thuoc": "Cao Bằng",
+        "dien_tich_km2": 6700.4,
+        "dan_so_tb_2024": 558500,
+        "bien_so": [
+            "11"
+        ],
+        "ma_vung_dien_thoai": "0206",
+        "so_don_vi_cap_huyen": 10
+    },
+    {
+        "ma": "da-nang",
+        "ten": "Đà Nẵng",
+        "tinh_ly": "Hải Châu",
+        "nay_thuoc": "Đà Nẵng",
+        "dien_tich_km2": 1284.7,
+        "dan_so_tb_2024": 1276000,
+        "bien_so": [
+            "43"
+        ],
+        "ma_vung_dien_thoai": "0236",
+        "so_don_vi_cap_huyen": 8
+    },
+    {
+        "ma": "dak-lak",
+        "ten": "Đắk Lắk",
+        "tinh_ly": "Buôn Ma Thuột",
+        "nay_thuoc": "Đắk Lắk",
+        "dien_tich_km2": 13070.4,
+        "dan_so_tb_2024": 1946200,
+        "bien_so": [
+            "47"
+        ],
+        "ma_vung_dien_thoai": "0262",
+        "so_don_vi_cap_huyen": 15
+    },
+    {
+        "ma": "dak-nong",
+        "ten": "Đắk Nông",
+        "tinh_ly": "Gia Nghĩa",
+        "nay_thuoc": "Lâm Đồng",
+        "dien_tich_km2": 6509.3,
+        "dan_so_tb_2024": 695700,
+        "bien_so": [
+            "48"
+        ],
+        "ma_vung_dien_thoai": "0261",
+        "so_don_vi_cap_huyen": 8
+    },
+    {
+        "ma": "dien-bien",
+        "ten": "Điện Biên",
+        "tinh_ly": "Điện Biên Phủ",
+        "nay_thuoc": "Điện Biên",
+        "dien_tich_km2": 9539.9,
+        "dan_so_tb_2024": 656700,
+        "bien_so": [
+            "27"
+        ],
+        "ma_vung_dien_thoai": "0215",
+        "so_don_vi_cap_huyen": 10
+    },
+    {
+        "ma": "dong-nai",
+        "ten": "Đồng Nai",
+        "tinh_ly": "Biên Hòa",
+        "nay_thuoc": "Đồng Nai",
+        "dien_tich_km2": 5863.6,
+        "dan_so_tb_2024": 3365400,
+        "bien_so": [
+            "39",
+            "60"
+        ],
+        "ma_vung_dien_thoai": "0251",
+        "so_don_vi_cap_huyen": 11
+    },
+    {
+        "ma": "dong-thap",
+        "ten": "Đồng Tháp",
+        "tinh_ly": "Cao Lãnh",
+        "nay_thuoc": "Đồng Tháp",
+        "dien_tich_km2": 3382.3,
+        "dan_so_tb_2024": 1601100,
+        "bien_so": [
+            "66"
+        ],
+        "ma_vung_dien_thoai": "0277",
+        "so_don_vi_cap_huyen": 12
+    },
+    {
+        "ma": "gia-lai",
+        "ten": "Gia Lai",
+        "tinh_ly": "Pleiku",
+        "nay_thuoc": "Gia Lai",
+        "dien_tich_km2": 15510.1,
+        "dan_so_tb_2024": 1634900,
+        "bien_so": [
+            "81"
+        ],
+        "ma_vung_dien_thoai": "0269",
+        "so_don_vi_cap_huyen": 17
+    },
+    {
+        "ma": "ha-giang",
+        "ten": "Hà Giang",
+        "tinh_ly": "Hà Giang",
+        "nay_thuoc": "Tuyên Quang",
+        "dien_tich_km2": 7927.6,
+        "dan_so_tb_2024": 911400,
+        "bien_so": [
+            "23"
+        ],
+        "ma_vung_dien_thoai": "0219",
+        "so_don_vi_cap_huyen": 11
+    },
+    {
+        "ma": "ha-nam",
+        "ten": "Hà Nam",
+        "tinh_ly": "Phủ Lý",
+        "nay_thuoc": "Ninh Bình",
+        "dien_tich_km2": 861.9,
+        "dan_so_tb_2024": 894200,
+        "bien_so": [
+            "90"
+        ],
+        "ma_vung_dien_thoai": "0226",
+        "so_don_vi_cap_huyen": 6
+    },
+    {
+        "ma": "ha-noi",
+        "ten": "Hà Nội",
+        "tinh_ly": "Hoàn Kiếm",
+        "nay_thuoc": "Hà Nội",
+        "dien_tich_km2": 3359.8,
+        "dan_so_tb_2024": 8717600,
+        "bien_so": [
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "40"
+        ],
+        "ma_vung_dien_thoai": "024",
+        "so_don_vi_cap_huyen": 30
+    },
+    {
+        "ma": "ha-tinh",
+        "ten": "Hà Tĩnh",
+        "tinh_ly": "Hà Tĩnh",
+        "nay_thuoc": "Hà Tĩnh",
+        "dien_tich_km2": 5994.5,
+        "dan_so_tb_2024": 1329800,
+        "bien_so": [
+            "38"
+        ],
+        "ma_vung_dien_thoai": "0239",
+        "so_don_vi_cap_huyen": 12
+    },
+    {
+        "ma": "hai-duong",
+        "ten": "Hải Dương",
+        "tinh_ly": "Hải Dương",
+        "nay_thuoc": "Hải Phòng",
+        "dien_tich_km2": 1668.3,
+        "dan_so_tb_2024": 1978200,
+        "bien_so": [
+            "34"
+        ],
+        "ma_vung_dien_thoai": "0220",
+        "so_don_vi_cap_huyen": 12
+    },
+    {
+        "ma": "hai-phong",
+        "ten": "Hải Phòng",
+        "tinh_ly": "Hồng Bàng",
+        "nay_thuoc": "Hải Phòng",
+        "dien_tich_km2": 1526.4,
+        "dan_so_tb_2024": 2124500,
+        "bien_so": [
+            "15",
+            "16"
+        ],
+        "ma_vung_dien_thoai": "0225",
+        "so_don_vi_cap_huyen": 15
+    },
+    {
+        "ma": "hau-giang",
+        "ten": "Hậu Giang",
+        "tinh_ly": "Vị Thanh",
+        "nay_thuoc": "Cần Thơ",
+        "dien_tich_km2": 1622.2,
+        "dan_so_tb_2024": 730000,
+        "bien_so": [
+            "95"
+        ],
+        "ma_vung_dien_thoai": "0293",
+        "so_don_vi_cap_huyen": 8
+    },
+    {
+        "ma": "ho-chi-minh",
+        "ten": "TP. Hồ Chí Minh",
+        "tinh_ly": "Quận 1",
+        "nay_thuoc": "TP. Hồ Chí Minh",
+        "dien_tich_km2": 2095.4,
+        "dan_so_tb_2024": 9543600,
+        "bien_so": [
+            "41",
+            "50",
+            "51",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "57",
+            "58",
+            "59"
+        ],
+        "ma_vung_dien_thoai": "028",
+        "so_don_vi_cap_huyen": 22
+    },
+    {
+        "ma": "hoa-binh",
+        "ten": "Hòa Bình",
+        "tinh_ly": "Hòa Bình",
+        "nay_thuoc": "Phú Thọ",
+        "dien_tich_km2": 4590.8,
+        "dan_so_tb_2024": 894500,
+        "bien_so": [
+            "28"
+        ],
+        "ma_vung_dien_thoai": "0218",
+        "so_don_vi_cap_huyen": 10
+    },
+    {
+        "ma": "hung-yen",
+        "ten": "Hưng Yên",
+        "tinh_ly": "Hưng Yên",
+        "nay_thuoc": "Hưng Yên",
+        "dien_tich_km2": 930.2,
+        "dan_so_tb_2024": 1318100,
+        "bien_so": [
+            "89"
+        ],
+        "ma_vung_dien_thoai": "0221",
+        "so_don_vi_cap_huyen": 10
+    },
+    {
+        "ma": "khanh-hoa",
+        "ten": "Khánh Hòa",
+        "tinh_ly": "Nha Trang",
+        "nay_thuoc": "Khánh Hòa",
+        "dien_tich_km2": 5200.1,
+        "dan_so_tb_2024": 1269300,
+        "bien_so": [
+            "79"
+        ],
+        "ma_vung_dien_thoai": "0258",
+        "so_don_vi_cap_huyen": 9
+    },
+    {
+        "ma": "kien-giang",
+        "ten": "Kiên Giang",
+        "tinh_ly": "Rạch Giá",
+        "nay_thuoc": "An Giang",
+        "dien_tich_km2": 6352.1,
+        "dan_so_tb_2024": 1766700,
+        "bien_so": [
+            "68"
+        ],
+        "ma_vung_dien_thoai": "0297",
+        "so_don_vi_cap_huyen": 15
+    },
+    {
+        "ma": "kon-tum",
+        "ten": "Kon Tum",
+        "tinh_ly": "Kon Tum",
+        "nay_thuoc": "Quảng Ngãi",
+        "dien_tich_km2": 9677.3,
+        "dan_so_tb_2024": 601800,
+        "bien_so": [
+            "82"
+        ],
+        "ma_vung_dien_thoai": "0260",
+        "so_don_vi_cap_huyen": 10
+    },
+    {
+        "ma": "lai-chau",
+        "ten": "Lai Châu",
+        "tinh_ly": "Lai Châu",
+        "nay_thuoc": "Lai Châu",
+        "dien_tich_km2": 9068.7,
+        "dan_so_tb_2024": 495500,
+        "bien_so": [
+            "25"
+        ],
+        "ma_vung_dien_thoai": "0213",
+        "so_don_vi_cap_huyen": 8
+    },
+    {
+        "ma": "lam-dong",
+        "ten": "Lâm Đồng",
+        "tinh_ly": "Đà Lạt",
+        "nay_thuoc": "Lâm Đồng",
+        "dien_tich_km2": 9781.2,
+        "dan_so_tb_2024": 1362500,
+        "bien_so": [
+            "49"
+        ],
+        "ma_vung_dien_thoai": "0263",
+        "so_don_vi_cap_huyen": 10
+    },
+    {
+        "ma": "lang-son",
+        "ten": "Lạng Sơn",
+        "tinh_ly": "Lạng Sơn",
+        "nay_thuoc": "Lạng Sơn",
+        "dien_tich_km2": 8310.2,
+        "dan_so_tb_2024": 814000,
+        "bien_so": [
+            "12"
+        ],
+        "ma_vung_dien_thoai": "0205",
+        "so_don_vi_cap_huyen": 11
+    },
+    {
+        "ma": "lao-cai",
+        "ten": "Lào Cai",
+        "tinh_ly": "Lào Cai",
+        "nay_thuoc": "Lào Cai",
+        "dien_tich_km2": 6364.3,
+        "dan_so_tb_2024": 792200,
+        "bien_so": [
+            "24"
+        ],
+        "ma_vung_dien_thoai": "0214",
+        "so_don_vi_cap_huyen": 9
+    },
+    {
+        "ma": "long-an",
+        "ten": "Long An",
+        "tinh_ly": "Tân An",
+        "nay_thuoc": "Tây Ninh",
+        "dien_tich_km2": 4494.8,
+        "dan_so_tb_2024": 1756200,
+        "bien_so": [
+            "62"
+        ],
+        "ma_vung_dien_thoai": "0272",
+        "so_don_vi_cap_huyen": 15
+    },
+    {
+        "ma": "nam-dinh",
+        "ten": "Nam Định",
+        "tinh_ly": "Nam Định",
+        "nay_thuoc": "Ninh Bình",
+        "dien_tich_km2": 1668.8,
+        "dan_so_tb_2024": 1894200,
+        "bien_so": [
+            "18"
+        ],
+        "ma_vung_dien_thoai": "0228",
+        "so_don_vi_cap_huyen": 9
+    },
+    {
+        "ma": "nghe-an",
+        "ten": "Nghệ An",
+        "tinh_ly": "Vinh",
+        "nay_thuoc": "Nghệ An",
+        "dien_tich_km2": 16486.5,
+        "dan_so_tb_2024": 3472300,
+        "bien_so": [
+            "37"
+        ],
+        "ma_vung_dien_thoai": "0238",
+        "so_don_vi_cap_huyen": 20
+    },
+    {
+        "ma": "ninh-binh",
+        "ten": "Ninh Bình",
+        "tinh_ly": "Hoa Lư",
+        "nay_thuoc": "Ninh Bình",
+        "dien_tich_km2": 1411.9,
+        "dan_so_tb_2024": 1030300,
+        "bien_so": [
+            "35"
+        ],
+        "ma_vung_dien_thoai": "0229",
+        "so_don_vi_cap_huyen": 7
+    },
+    {
+        "ma": "ninh-thuan",
+        "ten": "Ninh Thuận",
+        "tinh_ly": "Phan Rang – Tháp Chàm",
+        "nay_thuoc": "Khánh Hòa",
+        "dien_tich_km2": 3355.8,
+        "dan_so_tb_2024": 612700,
+        "bien_so": [
+            "85"
+        ],
+        "ma_vung_dien_thoai": "0259",
+        "so_don_vi_cap_huyen": 7
+    },
+    {
+        "ma": "phu-tho",
+        "ten": "Phú Thọ",
+        "tinh_ly": "Việt Trì",
+        "nay_thuoc": "Phú Thọ",
+        "dien_tich_km2": 3534.6,
+        "dan_so_tb_2024": 1543900,
+        "bien_so": [
+            "19"
+        ],
+        "ma_vung_dien_thoai": "0210",
+        "so_don_vi_cap_huyen": 13
+    },
+    {
+        "ma": "phu-yen",
+        "ten": "Phú Yên",
+        "tinh_ly": "Tuy Hòa",
+        "nay_thuoc": "Đắk Lắk",
+        "dien_tich_km2": 5026,
+        "dan_so_tb_2024": 885200,
+        "bien_so": [
+            "78"
+        ],
+        "ma_vung_dien_thoai": "0257",
+        "so_don_vi_cap_huyen": 9
+    },
+    {
+        "ma": "quang-binh",
+        "ten": "Quảng Bình",
+        "tinh_ly": "Đồng Hới",
+        "nay_thuoc": "Quảng Trị",
+        "dien_tich_km2": 7998.8,
+        "dan_so_tb_2024": 924800,
+        "bien_so": [
+            "73"
+        ],
+        "ma_vung_dien_thoai": "0232",
+        "so_don_vi_cap_huyen": 8
+    },
+    {
+        "ma": "quang-nam",
+        "ten": "Quảng Nam",
+        "tinh_ly": "Tam Kỳ",
+        "nay_thuoc": "Đà Nẵng",
+        "dien_tich_km2": 10574.9,
+        "dan_so_tb_2024": 1543900,
+        "bien_so": [
+            "92"
+        ],
+        "ma_vung_dien_thoai": "0235",
+        "so_don_vi_cap_huyen": 17
+    },
+    {
+        "ma": "quang-ngai",
+        "ten": "Quảng Ngãi",
+        "tinh_ly": "Quảng Ngãi",
+        "nay_thuoc": "Quảng Ngãi",
+        "dien_tich_km2": 5155.3,
+        "dan_so_tb_2024": 1259900,
+        "bien_so": [
+            "76"
+        ],
+        "ma_vung_dien_thoai": "0255",
+        "so_don_vi_cap_huyen": 13
+    },
+    {
+        "ma": "quang-ninh",
+        "ten": "Quảng Ninh",
+        "tinh_ly": "Hạ Long",
+        "nay_thuoc": "Quảng Ninh",
+        "dien_tich_km2": 6208,
+        "dan_so_tb_2024": 1396500,
+        "bien_so": [
+            "14"
+        ],
+        "ma_vung_dien_thoai": "0203",
+        "so_don_vi_cap_huyen": 13
+    },
+    {
+        "ma": "quang-tri",
+        "ten": "Quảng Trị",
+        "tinh_ly": "Đông Hà",
+        "nay_thuoc": "Quảng Trị",
+        "dien_tich_km2": 4701.2,
+        "dan_so_tb_2024": 659200,
+        "bien_so": [
+            "74"
+        ],
+        "ma_vung_dien_thoai": "0233",
+        "so_don_vi_cap_huyen": 10
+    },
+    {
+        "ma": "soc-trang",
+        "ten": "Sóc Trăng",
+        "tinh_ly": "Sóc Trăng",
+        "nay_thuoc": "Cần Thơ",
+        "dien_tich_km2": 3298.2,
+        "dan_so_tb_2024": 1205300,
+        "bien_so": [
+            "83"
+        ],
+        "ma_vung_dien_thoai": "0299",
+        "so_don_vi_cap_huyen": 11
+    },
+    {
+        "ma": "son-la",
+        "ten": "Sơn La",
+        "tinh_ly": "Sơn La",
+        "nay_thuoc": "Sơn La",
+        "dien_tich_km2": 14108.9,
+        "dan_so_tb_2024": 1330600,
+        "bien_so": [
+            "26"
+        ],
+        "ma_vung_dien_thoai": "0212",
+        "so_don_vi_cap_huyen": 12
+    },
+    {
+        "ma": "tay-ninh",
+        "ten": "Tây Ninh",
+        "tinh_ly": "Tây Ninh",
+        "nay_thuoc": "Tây Ninh",
+        "dien_tich_km2": 4041.7,
+        "dan_so_tb_2024": 1202800,
+        "bien_so": [
+            "70"
+        ],
+        "ma_vung_dien_thoai": "0276",
+        "so_don_vi_cap_huyen": 9
+    },
+    {
+        "ma": "thai-binh",
+        "ten": "Thái Bình",
+        "tinh_ly": "Thái Bình",
+        "nay_thuoc": "Hưng Yên",
+        "dien_tich_km2": 1584.6,
+        "dan_so_tb_2024": 1890400,
+        "bien_so": [
+            "17"
+        ],
+        "ma_vung_dien_thoai": "0227",
+        "so_don_vi_cap_huyen": 8
+    },
+    {
+        "ma": "thai-nguyen",
+        "ten": "Thái Nguyên",
+        "tinh_ly": "Thái Nguyên",
+        "nay_thuoc": "Thái Nguyên",
+        "dien_tich_km2": 3522,
+        "dan_so_tb_2024": 1365200,
+        "bien_so": [
+            "20"
+        ],
+        "ma_vung_dien_thoai": "0208",
+        "so_don_vi_cap_huyen": 9
+    },
+    {
+        "ma": "thanh-hoa",
+        "ten": "Thanh Hóa",
+        "tinh_ly": "Thanh Hóa",
+        "nay_thuoc": "Thanh Hóa",
+        "dien_tich_km2": 11114.7,
+        "dan_so_tb_2024": 3764200,
+        "bien_so": [
+            "36"
+        ],
+        "ma_vung_dien_thoai": "0237",
+        "so_don_vi_cap_huyen": 26
+    },
+    {
+        "ma": "thua-thien-hue",
+        "ten": "Thừa Thiên Huế",
+        "tinh_ly": "Thuận Hóa",
+        "nay_thuoc": "Huế",
+        "dien_tich_km2": 4947.1,
+        "dan_so_tb_2024": 1178600,
+        "bien_so": [
+            "75"
+        ],
+        "ma_vung_dien_thoai": "0234",
+        "so_don_vi_cap_huyen": 9
+    },
+    {
+        "ma": "tien-giang",
+        "ten": "Tiền Giang",
+        "tinh_ly": "Mỹ Tho",
+        "nay_thuoc": "Đồng Tháp",
+        "dien_tich_km2": 2556.4,
+        "dan_so_tb_2024": 1796100,
+        "bien_so": [
+            "63"
+        ],
+        "ma_vung_dien_thoai": "0273",
+        "so_don_vi_cap_huyen": 11
+    },
+    {
+        "ma": "tra-vinh",
+        "ten": "Trà Vinh",
+        "tinh_ly": "Trà Vinh",
+        "nay_thuoc": "Vĩnh Long",
+        "dien_tich_km2": 2390.8,
+        "dan_so_tb_2024": 1023900,
+        "bien_so": [
+            "84"
+        ],
+        "ma_vung_dien_thoai": "0294",
+        "so_don_vi_cap_huyen": 9
+    },
+    {
+        "ma": "tuyen-quang",
+        "ten": "Tuyên Quang",
+        "tinh_ly": "Tuyên Quang",
+        "nay_thuoc": "Tuyên Quang",
+        "dien_tich_km2": 5868,
+        "dan_so_tb_2024": 820300,
+        "bien_so": [
+            "22"
+        ],
+        "ma_vung_dien_thoai": "0207",
+        "so_don_vi_cap_huyen": 7
+    },
+    {
+        "ma": "vinh-long",
+        "ten": "Vĩnh Long",
+        "tinh_ly": "Vĩnh Long",
+        "nay_thuoc": "Vĩnh Long",
+        "dien_tich_km2": 1525.7,
+        "dan_so_tb_2024": 1037300,
+        "bien_so": [
+            "64"
+        ],
+        "ma_vung_dien_thoai": "0270",
+        "so_don_vi_cap_huyen": 8
+    },
+    {
+        "ma": "vinh-phuc",
+        "ten": "Vĩnh Phúc",
+        "tinh_ly": "Vĩnh Yên",
+        "nay_thuoc": "Phú Thọ",
+        "dien_tich_km2": 1236,
+        "dan_so_tb_2024": 1225300,
+        "bien_so": [
+            "88"
+        ],
+        "ma_vung_dien_thoai": "0211",
+        "so_don_vi_cap_huyen": 9
+    },
+    {
+        "ma": "yen-bai",
+        "ten": "Yên Bái",
+        "tinh_ly": "Yên Bái",
+        "nay_thuoc": "Lào Cai",
+        "dien_tich_km2": 6892.7,
+        "dan_so_tb_2024": 864400,
+        "bien_so": [
+            "21"
+        ],
+        "ma_vung_dien_thoai": "0216",
+        "so_don_vi_cap_huyen": 9
+    }
+]
